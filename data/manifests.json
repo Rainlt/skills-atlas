@@ -21365,6 +21365,44 @@
       "type": "blob"
     }
   ],
+  "640f6ce128925cb02a68ab6dfb7c12004e4a88fc": [
+    {
+      "path": "LICENSE",
+      "sha": "2d5d857a968ec3ec82f7eb87eff5feb80bd4c99a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "SKILL.md",
+      "sha": "607d89053e1664b1f2ae4d78b1ab377190f05227",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha": "626dbd80f865574d8bf3115c790a043c8a85ca11",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "references/weread.md",
+      "sha": "d38cdd03733fcf850e9be1dab83b15f064de1de6",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "scripts/collect.py",
+      "sha": "531b929b7c0392436a49759b909284802e4f0c01",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "scripts/localize_images.py",
+      "sha": "974ef924f5b6c4d5b696797a3817aa830280bd3f",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
   "2225bc985b4a824d5505b387613cce26de9005ed": [
     {
       "path": ".gitignore",

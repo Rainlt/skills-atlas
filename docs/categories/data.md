@@ -1,11 +1,12 @@
 # 数据分析与可视化
 
-[返回总目录](../../CATALOG.md) · 66 个条目 · 分类为规则初分，欢迎纠错。
+[返回总目录](../../CATALOG.md) · 67 个条目 · 分类为规则初分，欢迎纠错。
 
 复制完整 ID 后运行 `python3 atlas.py download <ID> --dest ./downloads/<目录名>`。
 
 | 名称与来源 | 用途（上游原文） | 完整 ID |
 |---|---|---|
+| [wechat-official-account-archive](https://github.com/Rainlt/skills-atlas/tree/34622a56a03cba8d1eec6006d5f56fcd795ec848/skills/wechat-official-account-archive) | Archive posts from a list of WeChat Official Accounts with offline images, publication-frequency statistics, and content review. Use for 微信公众号采集、批量图文离线归档、按月份筛选标题、公众号更新频率或行业月报。适用于已获授权的微信读书会话和公开原文。仅阅读单篇已给链接时可直接用现有单篇阅读器。 | `Rainlt/skills-atlas/skills/wechat-official-account-archive` |
 | [jupyter-notebook](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/jupyter-notebook) | Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script `new_notebook.py` to generate a clean s | `openai/skills/skills/.curated/jupyter-notebook` |
 | [ai-engineering-toolkit](https://github.com/sickn33/agentic-awesome-skills/tree/a3072641b750a1fb2f6ce695a5f984ea3d4c3ec1/skills/ai-engineering-toolkit) | Overview of six AI engineering workflows: prompt evaluation (8-dimension scoring), context budget planning, RAG pipeline design, agent security audit (65-point checklist), eval harness building, and product sense coachin | `sickn33/agentic-awesome-skills/skills/ai-engineering-toolkit` |
 | [alpha-vantage](https://github.com/sickn33/agentic-awesome-skills/tree/a3072641b750a1fb2f6ce695a5f984ea3d4c3ec1/skills/alpha-vantage) | Access 20+ years of global financial data: equities, options, forex, crypto, commodities, economic indicators, and 50+ technical indicators. | `sickn33/agentic-awesome-skills/skills/alpha-vantage` |

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "snapshot": "71c5d0c8608e0c2e",
-  "generated_at": "2026-11-18T01:09:50.041697+00:00",
+  "snapshot": "1572aa580038932c",
+  "generated_at": "2026-11-30T02:50:20.382603+00:00",
   "stats": {
     "sources": 28,
-    "scanned_skills": 4049,
-    "unique_bundles": 4049,
+    "scanned_skills": 4050,
+    "unique_bundles": 4050,
     "exact_duplicates_removed": 0,
     "same_name_families": 99,
     "excluded_identical_distribution_copies": 5227,
@@ -342,17 +342,18 @@
       "priority": 15,
       "include": [
         "skills/image-to-editable-svg/",
-        "skills/paper-narrative/"
+        "skills/paper-narrative/",
+        "skills/wechat-official-account-archive/"
       ],
-      "pinned_commit": "3953b134e810780681b734ab70e3e902c3d5924c",
-      "note_zh": "自有技能：科研框图转可编辑SVG，以及从证据组织论文主线。只索引明确白名单。",
-      "compatibility": "按技能区分：image-to-editable-svg 需 Python 3.11+ 与固定本地描摹依赖；paper-narrative 为纯指导，无额外运行时或付费接口。",
-      "commit": "3953b134e810780681b734ab70e3e902c3d5924c",
-      "tree_sha": "fce75812546f086eb9a4b2a8efed07adc272f1fb",
+      "pinned_commit": "34622a56a03cba8d1eec6006d5f56fcd795ec848",
+      "note_zh": "自有技能：科研框图转可编辑SVG，从证据组织论文主线，以及微信公众号图文离线归档。只索引明确白名单。",
+      "compatibility": "按技能区分：image-to-editable-svg 需 Python 3.11+ 与固定本地描摹依赖；paper-narrative 为纯指导；wechat-official-account-archive 使用 Python 及授权的本地 WeRSS 会话，图片修复可独立运行。",
+      "commit": "34622a56a03cba8d1eec6006d5f56fcd795ec848",
+      "tree_sha": "198ad365d0ecdc244e41671298a319cba6972348",
       "branch": "main",
       "archived": false,
       "repository_license": "MIT",
-      "skills_scanned": 2,
+      "skills_scanned": 3,
       "url": "https://github.com/Rainlt/skills-atlas",
       "excluded_skill_files": 0,
       "excluded_identical_distribution_copies": 0
@@ -43896,10 +43897,10 @@
         {
           "repo": "Rainlt/skills-atlas",
           "path": "skills/image-to-editable-svg",
-          "commit": "3953b134e810780681b734ab70e3e902c3d5924c",
+          "commit": "34622a56a03cba8d1eec6006d5f56fcd795ec848",
           "bundle_sha": "e05ef829e25834c581cad291c4838f2146914c1d",
           "skill_sha": "704611f9ebe2b1bbd06d1a13b9b50e5f447b43ca",
-          "url": "https://github.com/Rainlt/skills-atlas/tree/3953b134e810780681b734ab70e3e902c3d5924c/skills/image-to-editable-svg",
+          "url": "https://github.com/Rainlt/skills-atlas/tree/34622a56a03cba8d1eec6006d5f56fcd795ec848/skills/image-to-editable-svg",
           "priority": 15,
           "kind": "collection",
           "license": {
@@ -43907,7 +43908,7 @@
             "repository": "MIT",
             "content_hint": "MIT",
             "review_required": false,
-            "url": "https://github.com/Rainlt/skills-atlas/tree/3953b134e810780681b734ab70e3e902c3d5924c/skills/image-to-editable-svg"
+            "url": "https://github.com/Rainlt/skills-atlas/tree/34622a56a03cba8d1eec6006d5f56fcd795ec848/skills/image-to-editable-svg"
           },
           "notices": [
             {
@@ -43921,7 +43922,7 @@
       "instruction_sha256": "5143ceb5010e35e19e3aac1698c06d53c8406882baf775d416a626331af5931a",
       "upstream_category": null,
       "declared_risk": null,
-      "compatibility": "按技能区分：image-to-editable-svg 需 Python 3.11+ 与固定本地描摹依赖；paper-narrative 为纯指导，无额外运行时或付费接口。",
+      "compatibility": "按技能区分：image-to-editable-svg 需 Python 3.11+ 与固定本地描摹依赖；paper-narrative 为纯指导；wechat-official-account-archive 使用 Python 及授权的本地 WeRSS 会话，图片修复可独立运行。",
       "has_external_refs": false,
       "format_issues": []
     },
@@ -43942,10 +43943,10 @@
         {
           "repo": "Rainlt/skills-atlas",
           "path": "skills/paper-narrative",
-          "commit": "3953b134e810780681b734ab70e3e902c3d5924c",
+          "commit": "34622a56a03cba8d1eec6006d5f56fcd795ec848",
           "bundle_sha": "e035a19322ec1f7086466bcfbfe3156dd732f63a",
           "skill_sha": "59dcfda3f6c3bc576da13630c5a26b374c3b1d1a",
-          "url": "https://github.com/Rainlt/skills-atlas/tree/3953b134e810780681b734ab70e3e902c3d5924c/skills/paper-narrative",
+          "url": "https://github.com/Rainlt/skills-atlas/tree/34622a56a03cba8d1eec6006d5f56fcd795ec848/skills/paper-narrative",
           "priority": 15,
           "kind": "collection",
           "license": {
@@ -43953,7 +43954,7 @@
             "repository": "MIT",
             "content_hint": "MIT",
             "review_required": false,
-            "url": "https://github.com/Rainlt/skills-atlas/tree/3953b134e810780681b734ab70e3e902c3d5924c/skills/paper-narrative"
+            "url": "https://github.com/Rainlt/skills-atlas/tree/34622a56a03cba8d1eec6006d5f56fcd795ec848/skills/paper-narrative"
           },
           "notices": [
             {
@@ -43967,7 +43968,55 @@
       "instruction_sha256": "a223bc8722358b522e1f22a98b3d18a63eefafd5af5ef631bf04f336be5eec39",
       "upstream_category": null,
       "declared_risk": null,
-      "compatibility": "按技能区分：image-to-editable-svg 需 Python 3.11+ 与固定本地描摹依赖；paper-narrative 为纯指导，无额外运行时或付费接口。",
+      "compatibility": "按技能区分：image-to-editable-svg 需 Python 3.11+ 与固定本地描摹依赖；paper-narrative 为纯指导；wechat-official-account-archive 使用 Python 及授权的本地 WeRSS 会话，图片修复可独立运行。",
+      "has_external_refs": false,
+      "format_issues": []
+    },
+    {
+      "id": "Rainlt/skills-atlas/skills/wechat-official-account-archive",
+      "name": "wechat-official-account-archive",
+      "description": "Archive posts from a list of WeChat Official Accounts with offline images, publication-frequency statistics, and content review. Use for 微信公众号采集、批量图文离线归档、按月份筛选标题、公众号更新频率或行业月报。适用于已获授权的微信读书会话和公开原文。仅阅读单篇已给链接时可直接用现有单篇阅读器。",
+      "categories": [
+        "data",
+        "media",
+        "testing"
+      ],
+      "tags_zh": [
+        "数据分析与可视化",
+        "测试、调试与代码评审",
+        "设计、图像、音频与视频"
+      ],
+      "aliases": [],
+      "locations": [
+        {
+          "repo": "Rainlt/skills-atlas",
+          "path": "skills/wechat-official-account-archive",
+          "commit": "34622a56a03cba8d1eec6006d5f56fcd795ec848",
+          "bundle_sha": "640f6ce128925cb02a68ab6dfb7c12004e4a88fc",
+          "skill_sha": "607d89053e1664b1f2ae4d78b1ab377190f05227",
+          "url": "https://github.com/Rainlt/skills-atlas/tree/34622a56a03cba8d1eec6006d5f56fcd795ec848/skills/wechat-official-account-archive",
+          "priority": 15,
+          "kind": "collection",
+          "license": {
+            "declared": null,
+            "repository": "MIT",
+            "content_hint": "MIT",
+            "review_required": true,
+            "url": "https://github.com/Rainlt/skills-atlas/tree/34622a56a03cba8d1eec6006d5f56fcd795ec848/skills/wechat-official-account-archive"
+          },
+          "notices": [
+            {
+              "path": "LICENSE",
+              "sha": "2d5d857a968ec3ec82f7eb87eff5feb80bd4c99a",
+              "mode": "100644"
+            }
+          ]
+        }
+      ],
+      "instruction_sha256": "2392b8954ba791013ca25172f89c682722153065864e36a47fa28cbdf20668cd",
+      "upstream_category": null,
+      "declared_risk": null,
+      "compatibility": "按技能区分：image-to-editable-svg 需 Python 3.11+ 与固定本地描摹依赖；paper-narrative 为纯指导；wechat-official-account-archive 使用 Python 及授权的本地 WeRSS 会话，图片修复可独立运行。",
       "has_external_refs": false,
       "format_issues": []
     },
