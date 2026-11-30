@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号图文归档"
+  short_description: "按名单和时间先筛标题，归档公众号正文与离线图片，并评估发文频率与内容质量"
+  default_prompt: "使用 $wechat-official-account-archive，按名单采集当月相关推文，保留正文、离线图片和发文频率。"
