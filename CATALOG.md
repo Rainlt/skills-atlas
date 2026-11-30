@@ -1,6 +1,6 @@
 # 技能分类目录
 
-索引快照：`71c5d0c8608e0c2e`。主分类用于下表计数；交叉标签可在命令行筛选。
+索引快照：`1572aa580038932c`。主分类用于下表计数；交叉标签可在命令行筛选。
 
 搜索：`python3 atlas.py search '科研'`。查看条目：`python3 atlas.py show <ID>`。
 
@@ -8,7 +8,7 @@
 |---|---:|
 | [文档、表格与演示](docs/categories/documents.md) | 32 |
 | [科研、文献与科学计算](docs/categories/research.md) | 226 |
-| [数据分析与可视化](docs/categories/data.md) | 66 |
+| [数据分析与可视化](docs/categories/data.md) | 67 |
 | [AI、模型与智能体](docs/categories/ai.md) | 295 |
 | [前端、界面与体验](docs/categories/frontend.md) | 134 |
 | [后端、API 与架构](docs/categories/backend.md) | 118 |

@@ -811,7 +811,7 @@
       "note": "已核对发布模板、渠道与运行时要求；未安装或测试平台读取。"
     },
     "Rainlt/skills-atlas/skills/image-to-editable-svg": {
-      "commit": "3953b134e810780681b734ab70e3e902c3d5924c",
+      "commit": "34622a56a03cba8d1eec6006d5f56fcd795ec848",
       "bundle_sha": "e05ef829e25834c581cad291c4838f2146914c1d",
       "level": "task_verified",
       "date": "2026-10-29",
@@ -838,8 +838,15 @@
       "date": "2026-11-04",
       "note": "完整固定源7文件与技能目录3文件核验通过。官方自测与独立离线检查完成：10项中7项通过，嵌套引用、GFM表格和网络退出码说明3项存在限制。无真实网站抓取，不把解析用例当成功率验证；图片仅保留远程引用，不含下载或OCR。"
     },
+    "Rainlt/skills-atlas/skills/wechat-official-account-archive": {
+      "commit": "34622a56a03cba8d1eec6006d5f56fcd795ec848",
+      "bundle_sha": "640f6ce128925cb02a68ab6dfb7c12004e4a88fc",
+      "level": "download_verified",
+      "date": "2026-11-30",
+      "note": "完整发布目录已核对。列表分组分页、日期筛选和去重用受控输入验证；真实微信图片下载、纯图片推文 HTML 导出及离线引用检查通过。采集方法沿用已有授权会话的实测流程，新封装入口未再做授权登录和批量远端采集。"
+    },
     "Rainlt/skills-atlas/skills/paper-narrative": {
-      "commit": "3953b134e810780681b734ab70e3e902c3d5924c",
+      "commit": "34622a56a03cba8d1eec6006d5f56fcd795ec848",
       "bundle_sha": "e035a19322ec1f7086466bcfbfe3156dd732f63a",
       "level": "download_verified",
       "date": "2026-11-04",
@@ -947,6 +954,14 @@
       "微信文章",
       "微信公号",
       "wechat article reader"
+    ],
+    "Rainlt/skills-atlas/skills/wechat-official-account-archive": [
+      "微信公众号图文归档",
+      "微信公众号爬取",
+      "公众号采集",
+      "公众号离线图片",
+      "公众号发文频率",
+      "WeRSS"
     ],
     "Rainlt/skills-atlas/skills/paper-narrative": [
       "论文叙事",
