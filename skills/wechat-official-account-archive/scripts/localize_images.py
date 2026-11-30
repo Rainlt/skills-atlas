@@ -6,6 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 from html import unescape
 import json
+import math
 import os
 from pathlib import Path, PurePosixPath
 import posixpath
@@ -36,6 +37,8 @@ def remote_url(value):
         return None
     if parts.scheme not in {'https', 'http'} or not parts.netloc or not parts.path:
         return None
+    if parts.scheme == 'https' and parts.netloc in HOSTS:
+        return parts._replace(fragment='').geturl()
     return value
 
 
@@ -134,6 +137,8 @@ def fetch_images(urls, assets, jobs, interval):
 def archive_images(source, destination, asset_store, jobs, interval):
     if source.resolve() == destination.resolve():
         raise ValueError('Use a different output ZIP and replace the original only after validation.')
+    if destination.exists():
+        raise ValueError('Choose a new output ZIP to preserve existing results.')
     asset_store.mkdir(parents=True, exist_ok=True)
     documents = {}
     usage = {}
@@ -229,7 +234,7 @@ def main():
     if args.verify:
         result = verify_archive(args.source)
     else:
-        if args.destination is None or args.asset_store is None or args.interval < 0.25:
+        if args.destination is None or args.asset_store is None or not math.isfinite(args.interval) or args.interval < 0.25:
             parser.error('Provide a destination, asset store and an interval of at least 0.25 seconds.')
         result = archive_images(args.source, args.destination, args.asset_store, args.jobs, args.interval)
     print(json.dumps(result, ensure_ascii=False))
