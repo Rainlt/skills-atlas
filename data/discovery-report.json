@@ -1,38 +1,38 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-10-23T14:32:35.013281+00:00",
+  "checked_at": "2026-12-07T09:50:26.998779+00:00",
   "status": "complete",
   "searches": [
     {
       "query": "topic:agent-skills stars:>=100 archived:false",
-      "total_count": 1012,
+      "total_count": 1501,
       "returned": 20,
       "results": [
         "morluto/rea",
-        "anthropics/skills",
         "DietrichGebert/ponytail",
+        "anthropics/skills",
+        "garrytan/gstack",
+        "Leonxlnx/taste-skill",
+        "pbakaus/impeccable",
         "addyosmani/agent-skills",
         "paperclipai/paperclip",
         "nexu-io/open-design",
-        "Leonxlnx/taste-skill",
         "tt-a1i/archify",
-        "ComposioHQ/awesome-claude-skills",
+        "heygen-com/hyperframes",
         "career-ops-hq/career-ops",
+        "mvanhorn/last30days-skill",
+        "ComposioHQ/awesome-claude-skills",
         "cathrynlavery/diagram-design",
         "blader/humanizer",
-        "hesreallyhim/awesome-claude-code",
         "coreyhaines31/marketingskills",
+        "emilkowalski/skills",
         "K-Dense-AI/scientific-agent-skills",
-        "VoltAgent/awesome-openclaw-skills",
-        "CherryHQ/cherry-studio",
-        "sickn33/agentic-awesome-skills",
-        "alibaba/open-code-review",
-        "reactive-resume/reactive-resume"
+        "hesreallyhim/awesome-claude-code"
       ]
     },
     {
       "query": "\"research\" skill in:name,description stars:>=100 archived:false",
-      "total_count": 211,
+      "total_count": 251,
       "returned": 20,
       "results": [
         "affaan-m/ECC",
@@ -42,24 +42,24 @@
         "zhaoxuya520/reverse-skill",
         "alirezarezvani/claude-skills",
         "wanshuiyin/Auto-claude-code-research-in-sleep",
-        "Orchestra-Research/AI-Research-SKILLs",
         "Imbad0202/academic-research-skills-codex",
-        "trailofbits/skills",
-        "Master-cai/Research-Paper-Writing-Skills",
-        "Ryze-AI-Adgent/open-seo-mcp-skills",
-        "0xNyk/awesome-hermes-agent",
-        "aipoch/open-science",
-        "zLanqing/codex-claude-academic-skills",
-        "brycewang-stanford/Auto-Empirical-Research-Skills",
+        "Orchestra-Research/AI-Research-SKILLs",
+        "Jakeschincariol/instagram-agent-skill",
+        "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
         "ScrapeCreators/social-media-research-skills",
-        "muxuuu/serenity-skill",
-        "Leonxlnx/unlazy",
-        "gadievron/raptor"
+        "Master-cai/Research-Paper-Writing-Skills",
+        "trailofbits/skills",
+        "zLanqing/codex-claude-academic-skills",
+        "WUBING2023/PaperSpine",
+        "0xNyk/awesome-hermes-agent",
+        "Appllama/appllama-skills",
+        "brycewang-stanford/Auto-Empirical-Research-Skills",
+        "aipoch/open-science"
       ]
     },
     {
       "query": "\"long-horizon\" agent in:name,description archived:false",
-      "total_count": 1091,
+      "total_count": 1250,
       "returned": 20,
       "results": [
         "cocoindex-io/cocoindex",
@@ -67,7 +67,8 @@
         "microsoft/CUAWright",
         "datacurve-ai/deep-swe",
         "AMAP-ML/LongHorizon-Harness",
-        "InternScience/InternAgent",
+        "RainBowLuoCS/Gamer",
+        "InternScience/SageAgent",
         "AutoTrustAI/PaperGuru-Benchmark",
         "Accio-org/CommerceAgentBench",
         "pat-jj/harness-1",
@@ -75,18 +76,17 @@
         "cayu-dev/cayu",
         "WooooDyy/AgentGym-RL",
         "RUC-NLPIR/Awesome-Long-Horizon-Agents",
-        "SAIL-Research-Lab/cheetahclaws",
         "verl-project/uni-agent",
-        "ksenxx/kiss_ai",
         "Omni-Interaction-Gander/Omni-Interaction-Agent",
         "scaleapi/SWE-bench_Pro-os",
         "hkust-nlp/Toolathlon",
-        "PV-Bhat/vibe-check-mcp-server"
+        "PV-Bhat/vibe-check-mcp-server",
+        "alexisfox7/PRO-LONG"
       ]
     },
     {
       "query": "\"long-running\" agent in:name,description stars:>=10 archived:false",
-      "total_count": 112,
+      "total_count": 137,
       "returned": 20,
       "results": [
         "OthmanAdi/planning-with-files",
@@ -96,18 +96,18 @@
         "gotalab/cc-sdd",
         "moazbuilds/CodeMachine-CLI",
         "durable-workflow/workflow",
-        "polyuiislab/infiAgent",
-        "voyag-commits/Open-Source-Astra-Alternative",
-        "mims-harvard/AutoScientists",
+        "usemoss/moss",
+        "polyuiislab-org/infiAgent",
         "anthropics/cwc-long-running-agents",
+        "mims-harvard/AutoScientists",
+        "voyag-commits/Open-Source-Astra-Alternative",
         "ekailabs/contexto",
-        "pizza-bot-app/pizza-bot",
         "GaosCode/PlanWeave",
-        "brainqub3/jar3d_meta_expert",
         "Intelligent-Internet/zenith",
+        "brainqub3/jar3d_meta_expert",
         "PageAI-Pro/ralph-loop",
         "mkurman/zorai",
-        "arcee-ai/nac",
+        "Astrmira/Varin",
         "graniet/kheish"
       ]
     }
@@ -119,32 +119,32 @@
     "OthmanAdi/planning-with-files",
     "DietrichGebert/ponytail",
     "bytedance/deer-flow",
-    "loopx-project/loopx",
-    "PrimeIntellect-ai/prime-agent",
-    "addyosmani/agent-skills",
-    "mvanhorn/last30days-skill",
     "microsoft/CUAWright",
-    "agentscope-ai/agentscope-java",
-    "paperclipai/paperclip",
-    "Imbad0202/academic-research-skills",
+    "PrimeIntellect-ai/prime-agent",
+    "garrytan/gstack",
+    "mvanhorn/last30days-skill",
     "datacurve-ai/deep-swe",
+    "agentscope-ai/agentscope-java",
+    "Leonxlnx/taste-skill",
+    "Imbad0202/academic-research-skills",
+    "AMAP-ML/LongHorizon-Harness",
     "golutra/golutra",
-    "0xNyk/awesome-hermes-agent",
-    "0xsarwagya/ontoly",
-    "1NickPappas/move-code-quality-skill",
-    "263311487-ux/falsify"
+    "274326424/video-content-extractor",
+    "2slides/slides-generation-2slides-skills",
+    "5dive-ai/skills",
+    "70v-Yoyo/md2video-audio-skill"
   ],
   "errors": [],
   "limits": {
     "schema_version": 1,
+    "excluded_repositories": [
+      "yrui-cmd/cell_su7"
+    ],
     "results_per_query": 20,
     "search_inspections": 16,
     "queue_inspections": 4,
     "skill_samples": 3
   },
   "scope": "按检索式、排序和预算抽样，不代表覆盖全部 GitHub",
-  "acceptance": {
-    "required_repo": "loopx-project/loopx",
-    "passed": true
-  }
+  "acceptance": null
 }
