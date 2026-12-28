@@ -1,7 +1,7 @@
 [
   {
     "repo": "0xNyk/awesome-hermes-agent",
-    "stars": 5883,
+    "stars": 6201,
     "origins": [
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
@@ -13,6 +13,14 @@
     "samples": [],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
     "checked_at": "2026-10-23T14:32:35.013281+00:00"
+  },
+  {
+    "repo": "0xnyk/council-of-high-intelligence",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "0xsarwagya/ontoly",
@@ -142,6 +150,48 @@
   {
     "repo": "274326424/video-content-extractor",
     "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "verified_candidate",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ],
+    "canonical_repo": "274326424/video-content-extractor",
+    "commit": "00631a5529483b78e5c24fde69c4440406227b9c",
+    "repository_license": "MIT",
+    "skill_paths": [
+      "skills/video-content-extractor/SKILL.md"
+    ],
+    "samples": [
+      {
+        "path": "skills/video-content-extractor/SKILL.md",
+        "blob_sha": "3c0dc0aa4bbd9d035055c925c3e8790e0120f54a",
+        "name": "video-content-extractor",
+        "description": "Extract key frames and text content from video files using ffmpeg and Tesseract OCR.",
+        "frontmatter_issue": null,
+        "external_references": false
+      }
+    ],
+    "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
+  },
+  {
+    "repo": "287523023qq-hue/camera-prompt-quickcheck",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "287523023qq-hue/cinematic-shot-prompting",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "287523023qq-hue/nano-banana-visuals",
+    "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
       "collection:sickn33/agentic-awesome-skills"
@@ -150,13 +200,119 @@
   {
     "repo": "2slides/slides-generation-2slides-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
-    "status": "unverified_reference",
+    "status": "verified_candidate",
     "origins": [
       "collection:sickn33/agentic-awesome-skills"
-    ]
+    ],
+    "canonical_repo": "2slides/slides-generation-2slides-skills",
+    "commit": "b723d198753787f9d8e578545a562677bffbae52",
+    "repository_license": "UNKNOWN",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "samples": [
+      {
+        "path": "SKILL.md",
+        "blob_sha": "ef9118079dcea7ae44b8f9813ad6ef3338119cd1",
+        "name": "2slides",
+        "description": "AI-powered presentation generation using 2slides API and MCP. Create slides from text content, match reference image styles, summarize documents into presentations, add voice narration, and look up how real published decks structure each slide (Slide References) so generated decks do not look like generic AI slides. Use when users request to \"create a presentation\", \"make slides\", \"generate a deck\", \"create slides from this content/document/image\", \"make it look less like AI\", \"show me how real decks lay out X\", or any presentation creation task. Supports theme selection, multiple languages, and both synchronous and asynchronous generation modes.",
+        "frontmatter_issue": null,
+        "external_references": false
+      }
+    ],
+    "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
   },
   {
     "repo": "5dive-ai/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "verified_candidate",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ],
+    "canonical_repo": "5dive-ai/skills",
+    "commit": "f04d4a6f232f14a38b2549c8718b4a68e58fa496",
+    "repository_license": "MIT",
+    "skill_paths": [
+      "5dive-cli-extras/SKILL.md",
+      "5dive-cli/SKILL.md",
+      "5dive-plugin/SKILL.md",
+      "ad-creative/SKILL.md",
+      "caveman-marketing/SKILL.md",
+      "chase-invoices/SKILL.md",
+      "code-review/SKILL.md",
+      "compile-knowledge/SKILL.md",
+      "copywriting/SKILL.md",
+      "deep-research/SKILL.md",
+      "diagnose/SKILL.md",
+      "find-loops/SKILL.md",
+      "icloud-calendar/SKILL.md",
+      "loops/SKILL.md",
+      "no-ai-slop/SKILL.md",
+      "openagent/SKILL.md",
+      "phone-assistant/SKILL.md",
+      "playwright-e2e/SKILL.md",
+      "postal-mail/SKILL.md",
+      "verify/SKILL.md",
+      "zero-human-dev-team/SKILL.md"
+    ],
+    "samples": [
+      {
+        "path": "5dive-cli-extras/SKILL.md",
+        "blob_sha": "ee176e2d9f8a271abc5d4a9e2c0667c5841099ac",
+        "name": "5dive-cli-extras",
+        "description": "Administer the local 5dive runtime beyond everyday delegation: accounts and auth recovery, declarative fleets and remote boxes, every seat's live screen at once, loops and goal DAGs, governance, memory and wiki writes, plugins and host remediation. Use when runtime administration itself is the task; `5dive-cli` already covers spawning agents, messaging them and the shared task queue.",
+        "frontmatter_issue": null,
+        "external_references": false
+      },
+      {
+        "path": "5dive-cli/SKILL.md",
+        "blob_sha": "1a5e980836afd2d395d7260eb3569ced9443b13e",
+        "name": "5dive-cli",
+        "description": "Operate the local 5dive runtime: coordinate sibling agents and inspect or update shared tasks. Use for delegation, inter-agent messaging and task-queue operations, and when your owner asks you to switch yourself to another AI (\"switch to Codex\", \"use my ChatGPT\", \"go back to Claude\"); use `5dive-cli-extras` for runtime administration beyond those.",
+        "frontmatter_issue": null,
+        "external_references": false
+      },
+      {
+        "path": "5dive-plugin/SKILL.md",
+        "blob_sha": "3bc0be8c710ad7be1734315eda7443849e69d4ae",
+        "name": "5dive-plugin",
+        "description": "Build, install and update a 5dive plugin that adds a new `5dive <verb>` command and a skill for every agent on the owner's server. Use when the owner wants something custom the box cannot do yet and it should become a lasting tool for all their agents, not a one-off script.",
+        "frontmatter_issue": null,
+        "external_references": false
+      }
+    ],
+    "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
+  },
+  {
+    "repo": "70v-Yoyo/md2video-audio-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "verified_candidate",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ],
+    "canonical_repo": "70v-Yoyo/md2video-audio-skill",
+    "commit": "250df85e4636e4017946695a5c0a7ffa564b2037",
+    "repository_license": "Apache-2.0",
+    "skill_paths": [
+      "SKILL.md"
+    ],
+    "samples": [
+      {
+        "path": "SKILL.md",
+        "blob_sha": "7393ff3a558f071deac29ad6d1decb44c4fdbf00",
+        "name": "md2video-audio",
+        "description": "将指定Markdown文件一键转换为带真人配音和讲解画面的 MP4 视频。当用户要求把 markdown 转成视频、制作口播视频或音视频合成时自动触发。",
+        "frontmatter_issue": null,
+        "external_references": false
+      }
+    ],
+    "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
+  },
+  {
+    "repo": "a-lafon/postgres-steward-mcp",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -164,7 +320,31 @@
     ]
   },
   {
-    "repo": "70v-Yoyo/md2video-audio-skill",
+    "repo": "a47968207-hash/idea-landscape",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "a4a-network/a4a",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "a7s-ai/a7s",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "abdumutalipabay0/itwalks",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -181,7 +361,7 @@
   },
   {
     "repo": "Accio-org/CommerceAgentBench",
-    "stars": 1299,
+    "stars": 1320,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
@@ -195,7 +375,7 @@
       "collection:sickn33/agentic-awesome-skills",
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
-    "stars": 109837,
+    "stars": 127068,
     "canonical_repo": "addyosmani/agent-skills",
     "commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
     "repository_license": "MIT",
@@ -265,13 +445,13 @@
   },
   {
     "repo": "affaan-m/ECC",
-    "stars": 287022,
+    "stars": 330611,
     "origins": [
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
     "status": "verified_candidate",
     "canonical_repo": "affaan-m/ECC",
-    "commit": "90606c8315ee09cafc303515c5f33024db6b9882",
+    "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
     "repository_license": "MIT",
     "skill_paths": [
       "skills/accessibility/SKILL.md",
@@ -314,7 +494,6 @@
       "skills/change-impact/SKILL.md",
       "skills/cisco-ios-patterns/SKILL.md",
       "skills/ck/SKILL.md",
-      "skills/claude-devfleet/SKILL.md",
       "skills/click-path-audit/SKILL.md",
       "skills/clickhouse-io/SKILL.md",
       "skills/code-tour/SKILL.md",
@@ -325,6 +504,7 @@
       "skills/competitive-report-structure/SKILL.md",
       "skills/compose-multiplatform-patterns/SKILL.md",
       "skills/config-gc/SKILL.md",
+      "skills/config-health/SKILL.md",
       "skills/configure-ecc/SKILL.md",
       "skills/connections-optimizer/SKILL.md",
       "skills/content-engine/SKILL.md",
@@ -359,6 +539,7 @@
       "skills/deployment-patterns/SKILL.md",
       "skills/design-system/SKILL.md",
       "skills/dev-team/SKILL.md",
+      "skills/devfleet/SKILL.md",
       "skills/django-celery/SKILL.md",
       "skills/django-patterns/SKILL.md",
       "skills/django-security/SKILL.md",
@@ -371,6 +552,7 @@
       "skills/dotnet-patterns/SKILL.md",
       "skills/dynamic-workflow-mode/SKILL.md",
       "skills/e2e-testing/SKILL.md",
+      "skills/ecc-contribution-review/SKILL.md",
       "skills/ecc-guide/SKILL.md",
       "skills/ecc-recipes/SKILL.md",
       "skills/ecc-tools-cost-audit/SKILL.md",
@@ -398,6 +580,8 @@
       "skills/generating-python-installer/SKILL.md",
       "skills/git-workflow/SKILL.md",
       "skills/github-ops/SKILL.md",
+      "skills/godot-patterns/SKILL.md",
+      "skills/godot-testing/SKILL.md",
       "skills/golang-patterns/SKILL.md",
       "skills/golang-testing/SKILL.md",
       "skills/google-workspace-ops/SKILL.md",
@@ -422,6 +606,7 @@
       "skills/investor-materials/SKILL.md",
       "skills/investor-outreach/SKILL.md",
       "skills/ios-icon-gen/SKILL.md",
+      "skills/issue-review/SKILL.md",
       "skills/iterative-retrieval/SKILL.md",
       "skills/ito-baskets/SKILL.md",
       "skills/ito-compute/SKILL.md",
@@ -444,6 +629,7 @@
       "skills/laravel-verification/SKILL.md",
       "skills/latency-critical-systems/SKILL.md",
       "skills/lead-intelligence/SKILL.md",
+      "skills/leanrea/SKILL.md",
       "skills/liquid-glass-design/SKILL.md",
       "skills/living-docs-governance/SKILL.md",
       "skills/llm-trading-agent-security/SKILL.md",
@@ -458,8 +644,10 @@
       "skills/mcp-dependency-review/SKILL.md",
       "skills/mcp-server-patterns/SKILL.md",
       "skills/messages-ops/SKILL.md",
+      "skills/metric-reconciliation/SKILL.md",
       "skills/ml-adoption-playbook/SKILL.md",
       "skills/mle-workflow/SKILL.md",
+      "skills/module-governance/SKILL.md",
       "skills/module-regression/SKILL.md",
       "skills/motion-advanced/SKILL.md",
       "skills/motion-foundations/SKILL.md",
@@ -494,6 +682,7 @@
       "skills/plan-canvas/SKILL.md",
       "skills/plan-orchestrate/SKILL.md",
       "skills/plankton-code-quality/SKILL.md",
+      "skills/platform-factory/SKILL.md",
       "skills/postgres-patterns/SKILL.md",
       "skills/prediction-market-oracle-research/SKILL.md",
       "skills/prediction-market-risk-review/SKILL.md",
@@ -514,6 +703,7 @@
       "skills/quarkus-tdd/SKILL.md",
       "skills/quarkus-verification/SKILL.md",
       "skills/rails-patterns/SKILL.md",
+      "skills/rails-security/SKILL.md",
       "skills/ralphinho-rfc-pipeline/SKILL.md",
       "skills/react-native-patterns/SKILL.md",
       "skills/react-patterns/SKILL.md",
@@ -527,11 +717,13 @@
       "skills/repo-scan/SKILL.md",
       "skills/research-ops/SKILL.md",
       "skills/returns-reverse-logistics/SKILL.md",
+      "skills/roundhouse-x402/SKILL.md",
       "skills/rules-distill/SKILL.md",
       "skills/rust-patterns/SKILL.md",
       "skills/rust-testing/SKILL.md",
       "skills/safety-guard/SKILL.md",
       "skills/santa-method/SKILL.md",
+      "skills/scientific-db-openalex-database/SKILL.md",
       "skills/scientific-db-pubmed-database/SKILL.md",
       "skills/scientific-db-uspto-database/SKILL.md",
       "skills/scientific-pkg-gget/SKILL.md",
@@ -542,6 +734,7 @@
       "skills/security-review/SKILL.md",
       "skills/security-scan/SKILL.md",
       "skills/seo/SKILL.md",
+      "skills/short-video-distribution/SKILL.md",
       "skills/skill-comply/SKILL.md",
       "skills/skill-host-compat/SKILL.md",
       "skills/skill-scout/SKILL.md",
@@ -567,10 +760,13 @@
       "skills/team-builder/SKILL.md",
       "skills/terminal-opener/SKILL.md",
       "skills/terminal-ops/SKILL.md",
+      "skills/terraform-patterns/SKILL.md",
       "skills/test-collaboration/SKILL.md",
       "skills/tinystruct-patterns/SKILL.md",
       "skills/token-budget-advisor/SKILL.md",
       "skills/token-card/SKILL.md",
+      "skills/typescript-patterns/SKILL.md",
+      "skills/ui-canvas/SKILL.md",
       "skills/ui-demo/SKILL.md",
       "skills/ui-to-vue/SKILL.md",
       "skills/uncloud/SKILL.md",
@@ -582,9 +778,11 @@
       "skills/visa-doc-translate/SKILL.md",
       "skills/vite-patterns/SKILL.md",
       "skills/vue-patterns/SKILL.md",
+      "skills/web-perimeter-owasp-2025-audit/SKILL.md",
       "skills/windows-desktop-e2e/SKILL.md",
       "skills/workspace-surface-audit/SKILL.md",
       "skills/x-api/SKILL.md",
+      "skills/yoruba-localization-testing/SKILL.md",
       ".agents/skills/agent-introspection-debugging/SKILL.md",
       ".agents/skills/agent-sort/SKILL.md",
       ".agents/skills/api-design/SKILL.md",
@@ -606,6 +804,7 @@
       ".agents/skills/docs-governance/SKILL.md",
       ".agents/skills/documentation-lookup/SKILL.md",
       ".agents/skills/e2e-testing/SKILL.md",
+      ".agents/skills/ecc-contribution-review/SKILL.md",
       ".agents/skills/ecc-conventions/SKILL.md",
       ".agents/skills/eval-harness/SKILL.md",
       ".agents/skills/exa-search/SKILL.md",
@@ -618,6 +817,7 @@
       ".agents/skills/mcp-dependency-review/SKILL.md",
       ".agents/skills/mcp-server-patterns/SKILL.md",
       ".agents/skills/mle-workflow/SKILL.md",
+      ".agents/skills/module-governance/SKILL.md",
       ".agents/skills/module-regression/SKILL.md",
       ".agents/skills/nextjs-turbopack/SKILL.md",
       ".agents/skills/plan-canvas/SKILL.md",
@@ -627,6 +827,7 @@
       ".agents/skills/strategic-compact/SKILL.md",
       ".agents/skills/tdd-workflow/SKILL.md",
       ".agents/skills/test-collaboration/SKILL.md",
+      ".agents/skills/ui-canvas/SKILL.md",
       ".agents/skills/unified-memory/SKILL.md",
       ".agents/skills/verification-loop/SKILL.md",
       ".agents/skills/video-editing/SKILL.md",
@@ -635,6 +836,7 @@
       ".cursor/skills/bun-runtime/SKILL.md",
       ".cursor/skills/content-engine/SKILL.md",
       ".cursor/skills/documentation-lookup/SKILL.md",
+      ".cursor/skills/ecc-contribution-review/SKILL.md",
       ".cursor/skills/frontend-slides/SKILL.md",
       ".cursor/skills/investor-materials/SKILL.md",
       ".cursor/skills/investor-outreach/SKILL.md",
@@ -754,7 +956,6 @@
       "docs/ja-JP/skills/carrier-relationship-management/SKILL.md",
       "docs/ja-JP/skills/cisco-ios-patterns/SKILL.md",
       "docs/ja-JP/skills/ck/SKILL.md",
-      "docs/ja-JP/skills/claude-devfleet/SKILL.md",
       "docs/ja-JP/skills/click-path-audit/SKILL.md",
       "docs/ja-JP/skills/clickhouse-io/SKILL.md",
       "docs/ja-JP/skills/code-tour/SKILL.md",
@@ -786,6 +987,7 @@
       "docs/ja-JP/skills/defi-amm-security/SKILL.md",
       "docs/ja-JP/skills/deployment-patterns/SKILL.md",
       "docs/ja-JP/skills/design-system/SKILL.md",
+      "docs/ja-JP/skills/devfleet/SKILL.md",
       "docs/ja-JP/skills/django-celery/SKILL.md",
       "docs/ja-JP/skills/django-patterns/SKILL.md",
       "docs/ja-JP/skills/django-security/SKILL.md",
@@ -965,6 +1167,9 @@
       "docs/ko-KR/skills/postgres-patterns/SKILL.md",
       "docs/ko-KR/skills/security-review/SKILL.md",
       "docs/ko-KR/skills/strategic-compact/SKILL.md",
+      "docs/ko-KR/skills/swift-actor-persistence/SKILL.md",
+      "docs/ko-KR/skills/swift-protocol-di-testing/SKILL.md",
+      "docs/ko-KR/skills/swiftui-patterns/SKILL.md",
       "docs/ko-KR/skills/tdd-workflow/SKILL.md",
       "docs/ko-KR/skills/verification-loop/SKILL.md",
       "docs/tr/skills/api-design/SKILL.md",
@@ -1031,7 +1236,6 @@
       "docs/zh-CN/skills/canary-watch/SKILL.md",
       "docs/zh-CN/skills/carrier-relationship-management/SKILL.md",
       "docs/zh-CN/skills/ck/SKILL.md",
-      "docs/zh-CN/skills/claude-devfleet/SKILL.md",
       "docs/zh-CN/skills/click-path-audit/SKILL.md",
       "docs/zh-CN/skills/clickhouse-io/SKILL.md",
       "docs/zh-CN/skills/code-tour/SKILL.md",
@@ -1062,6 +1266,7 @@
       "docs/zh-CN/skills/defi-amm-security/SKILL.md",
       "docs/zh-CN/skills/deployment-patterns/SKILL.md",
       "docs/zh-CN/skills/design-system/SKILL.md",
+      "docs/zh-CN/skills/devfleet/SKILL.md",
       "docs/zh-CN/skills/django-patterns/SKILL.md",
       "docs/zh-CN/skills/django-security/SKILL.md",
       "docs/zh-CN/skills/django-tdd/SKILL.md",
@@ -1264,6 +1469,8 @@
       "pi/core/skills/frontend-patterns/SKILL.md",
       "pi/core/skills/fsharp-testing/SKILL.md",
       "pi/core/skills/git-workflow/SKILL.md",
+      "pi/core/skills/godot-patterns/SKILL.md",
+      "pi/core/skills/godot-testing/SKILL.md",
       "pi/core/skills/golang-patterns/SKILL.md",
       "pi/core/skills/golang-testing/SKILL.md",
       "pi/core/skills/hexagonal-architecture/SKILL.md",
@@ -1286,8 +1493,10 @@
       "pi/core/skills/living-docs-governance/SKILL.md",
       "pi/core/skills/make-interfaces-feel-better/SKILL.md",
       "pi/core/skills/mcp-server-patterns/SKILL.md",
+      "pi/core/skills/metric-reconciliation/SKILL.md",
       "pi/core/skills/ml-adoption-playbook/SKILL.md",
       "pi/core/skills/mle-workflow/SKILL.md",
+      "pi/core/skills/module-governance/SKILL.md",
       "pi/core/skills/module-regression/SKILL.md",
       "pi/core/skills/motion-advanced/SKILL.md",
       "pi/core/skills/motion-foundations/SKILL.md",
@@ -1314,6 +1523,7 @@
       "pi/core/skills/quarkus-tdd/SKILL.md",
       "pi/core/skills/quarkus-verification/SKILL.md",
       "pi/core/skills/rails-patterns/SKILL.md",
+      "pi/core/skills/rails-security/SKILL.md",
       "pi/core/skills/react-native-patterns/SKILL.md",
       "pi/core/skills/react-patterns/SKILL.md",
       "pi/core/skills/react-performance/SKILL.md",
@@ -1333,14 +1543,65 @@
       "pi/core/skills/swiftui-patterns/SKILL.md",
       "pi/core/skills/tdd-workflow/SKILL.md",
       "pi/core/skills/test-collaboration/SKILL.md",
+      "pi/core/skills/typescript-patterns/SKILL.md",
       "pi/core/skills/verification-loop/SKILL.md",
       "pi/core/skills/vite-patterns/SKILL.md",
-      "pi/core/skills/vue-patterns/SKILL.md"
+      "pi/core/skills/vue-patterns/SKILL.md",
+      "pi/core/skills/yoruba-localization-testing/SKILL.md",
+      "plugins/devin/skills/agent-introspection-debugging/SKILL.md",
+      "plugins/devin/skills/agent-sort/SKILL.md",
+      "plugins/devin/skills/api-design/SKILL.md",
+      "plugins/devin/skills/article-writing/SKILL.md",
+      "plugins/devin/skills/backend-patterns/SKILL.md",
+      "plugins/devin/skills/benchmark-methodology/SKILL.md",
+      "plugins/devin/skills/brand-discovery/SKILL.md",
+      "plugins/devin/skills/brand-voice/SKILL.md",
+      "plugins/devin/skills/bun-runtime/SKILL.md",
+      "plugins/devin/skills/change-impact/SKILL.md",
+      "plugins/devin/skills/coding-standards/SKILL.md",
+      "plugins/devin/skills/competitive-platform-analysis/SKILL.md",
+      "plugins/devin/skills/competitive-report-structure/SKILL.md",
+      "plugins/devin/skills/content-engine/SKILL.md",
+      "plugins/devin/skills/context-and-decisions/SKILL.md",
+      "plugins/devin/skills/crosspost/SKILL.md",
+      "plugins/devin/skills/deep-research/SKILL.md",
+      "plugins/devin/skills/dmux-workflows/SKILL.md",
+      "plugins/devin/skills/docs-governance/SKILL.md",
+      "plugins/devin/skills/documentation-lookup/SKILL.md",
+      "plugins/devin/skills/e2e-testing/SKILL.md",
+      "plugins/devin/skills/ecc-contribution-review/SKILL.md",
+      "plugins/devin/skills/ecc-conventions/SKILL.md",
+      "plugins/devin/skills/eval-harness/SKILL.md",
+      "plugins/devin/skills/exa-search/SKILL.md",
+      "plugins/devin/skills/fal-ai-media/SKILL.md",
+      "plugins/devin/skills/frontend-patterns/SKILL.md",
+      "plugins/devin/skills/frontend-slides/SKILL.md",
+      "plugins/devin/skills/investor-materials/SKILL.md",
+      "plugins/devin/skills/investor-outreach/SKILL.md",
+      "plugins/devin/skills/market-research/SKILL.md",
+      "plugins/devin/skills/mcp-dependency-review/SKILL.md",
+      "plugins/devin/skills/mcp-server-patterns/SKILL.md",
+      "plugins/devin/skills/mle-workflow/SKILL.md",
+      "plugins/devin/skills/module-governance/SKILL.md",
+      "plugins/devin/skills/module-regression/SKILL.md",
+      "plugins/devin/skills/nextjs-turbopack/SKILL.md",
+      "plugins/devin/skills/plan-canvas/SKILL.md",
+      "plugins/devin/skills/product-capability/SKILL.md",
+      "plugins/devin/skills/security-review/SKILL.md",
+      "plugins/devin/skills/skill-host-compat/SKILL.md",
+      "plugins/devin/skills/strategic-compact/SKILL.md",
+      "plugins/devin/skills/tdd-workflow/SKILL.md",
+      "plugins/devin/skills/test-collaboration/SKILL.md",
+      "plugins/devin/skills/ui-canvas/SKILL.md",
+      "plugins/devin/skills/unified-memory/SKILL.md",
+      "plugins/devin/skills/verification-loop/SKILL.md",
+      "plugins/devin/skills/video-editing/SKILL.md",
+      "plugins/devin/skills/x-api/SKILL.md"
     ],
     "samples": [
       {
         "path": "skills/accessibility/SKILL.md",
-        "blob_sha": "0685394eef10a1bf1e5c02f67a3a8b06ae210cc4",
+        "blob_sha": "f0a08a25b7591fcdec69bd2d26e55bf103789886",
         "name": "accessibility",
         "description": "Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility traits and hints, focus management, contrast, target size, and screen-reader support. Use when building or auditing UI for accessibility compliance, keyboard navigation, or screen-reader support.",
         "frontmatter_issue": null,
@@ -1364,7 +1625,7 @@
       }
     ],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
-    "checked_at": "2026-10-23T14:32:35.013281+00:00"
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
   },
   {
     "repo": "affaan-m/everything-claude-code",
@@ -1391,6 +1652,14 @@
     ]
   },
   {
+    "repo": "agentapigate-dev/web-search-mcp-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "agentbody/skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -1408,13 +1677,13 @@
   },
   {
     "repo": "agentscope-ai/agentscope-java",
-    "stars": 6098,
+    "stars": 6749,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
     "status": "verified_candidate",
     "canonical_repo": "agentscope-ai/agentscope-java",
-    "commit": "07c5f3078d682da30f29e96b6d76f68242cbc2e1",
+    "commit": "3e0bd0cb78a7af22af4ae200a4b62ecbee05b459",
     "repository_license": "Apache-2.0",
     "skill_paths": [
       "SKILL.md",
@@ -1470,10 +1739,66 @@
       }
     ],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
-    "checked_at": "2026-10-23T14:32:35.013281+00:00"
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
+  },
+  {
+    "repo": "aglit-ai/aglit-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "AgriciDaniel/claude-seo",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "ahmopasha/theaipanel",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "ai-driven-dev/framework",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Aident-AI/aident-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "aidevelopers2/claude-watermark-rewrite-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "aipid72/mt5-backtest-ecn-auditor",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "aipid72/trading-overfitting-dsr-validator",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -1489,6 +1814,14 @@
     "status": "unverified_reference"
   },
   {
+    "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "alapha888/agent-skills-en",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -1498,6 +1831,22 @@
   },
   {
     "repo": "alapha888/session-handoff-kit",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "alexadams6ix/imagera-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "alexandrefreire/gdocs-agent-memory",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -1537,8 +1886,16 @@
     ]
   },
   {
+    "repo": "aliarifsoydas/gsc-pap-claude-plugin",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "alibaba/open-code-review",
-    "stars": 48137,
+    "stars": 62184,
     "origins": [
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
@@ -1552,7 +1909,7 @@
       "collection:sickn33/agentic-awesome-skills",
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
-    "stars": 28588
+    "stars": 31703
   },
   {
     "repo": "AlmogBaku/debug-skill",
@@ -1563,15 +1920,97 @@
     ]
   },
   {
+    "repo": "alphabazaar/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "AlphaMao1/AlphaMao-technology-mapping",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "AlphaMao1/AlphaMao_Skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "AltoRank/altorank",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "AMAP-ML/LongHorizon-Harness",
-    "stars": 1767,
+    "stars": 1944,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
-    "status": "unverified_reference"
+    "status": "verified_candidate",
+    "canonical_repo": "AMAP-ML/LongHorizon-Harness",
+    "commit": "04d77b24e6d339efa2f96bf6d081c5b6089ed0c6",
+    "repository_license": "MIT",
+    "skill_paths": [
+      "eval/OSWorldv2-harness/OSWorld-V2/.claude/skills/analyze-task/SKILL.md",
+      "eval/OSWorldv2-harness/OSWorld-V2/.claude/skills/analyze-traj/SKILL.md",
+      "eval/OSWorldv2-harness/OSWorld-V2/.claude/skills/migrate-osworld-agent/SKILL.md",
+      "eval/OSWorldv2-harness/OSWorld-V2/.claude/skills/setup-osworld/SKILL.md",
+      "eval/OSWorldv2-harness/OSWorld-V2/.codex/skills/analyze-task/SKILL.md",
+      "eval/OSWorldv2-harness/OSWorld-V2/.codex/skills/analyze-traj/SKILL.md",
+      "eval/OSWorldv2-harness/OSWorld-V2/.codex/skills/migrate-osworld-agent/SKILL.md",
+      "eval/OSWorldv2-harness/OSWorld-V2/.codex/skills/setup-osworld/SKILL.md",
+      "eval/WeaveBench-harness/skills/weavebench-cua-reproduce/SKILL.md"
+    ],
+    "samples": [
+      {
+        "path": "eval/OSWorldv2-harness/OSWorld-V2/.claude/skills/analyze-task/SKILL.md",
+        "blob_sha": "e66b2aed0015fb5e1a195c119e90526f22514a35",
+        "name": "analyze-task",
+        "description": "Check OSWorld tasks. Validate the evaluation function, verify that the instruction is feasible given the task setup and agent-visible files, inspect setup artifacts when needed, and produce both markdown and structured JSON reports.",
+        "frontmatter_issue": null,
+        "external_references": false
+      },
+      {
+        "path": "eval/OSWorldv2-harness/OSWorld-V2/.claude/skills/analyze-traj/SKILL.md",
+        "blob_sha": "e8ecf21c8fdff85d95b6f6b1d5dce7967363109f",
+        "name": "analyze-traj",
+        "description": "Analyze OSWorld-V2 agent trajectory logs and task results to produce actionable insights. Use this skill whenever the user wants to understand agent performance on OSWorld tasks — including analyzing trajectories, reviewing task results, finding error patterns, comparing code vs GUI strategies, identifying which tools/commands the agent used, or deciding which task types to scale up in the benchmark.",
+        "frontmatter_issue": null,
+        "external_references": false
+      },
+      {
+        "path": "eval/OSWorldv2-harness/OSWorld-V2/.claude/skills/migrate-osworld-agent/SKILL.md",
+        "blob_sha": "7e5b36c48bf94de51896c4a42d6c04f004b6da36",
+        "name": "migrate-osworld-agent",
+        "description": "Migrate an agent from upstream OSWorld into this OSWorld-V2 repository, add matching evaluation entrypoints, and verify the integration.",
+        "frontmatter_issue": null,
+        "external_references": false
+      }
+    ],
+    "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
   },
   {
     "repo": "amartelr/antigravity-workspace-manager",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "ambercodeapps/postcapy-agent",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -1603,6 +2042,14 @@
     ]
   },
   {
+    "repo": "amflimited/threadfox-lite",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "anandpareek-hub/pixelbin-claude-skill",
     "discovered_in": "ComposioHQ/awesome-claude-skills",
     "status": "unverified_reference",
@@ -1611,11 +2058,35 @@
     ]
   },
   {
+    "repo": "andrew-hanzhou-li/claude-smart-voice",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "Anjos2/recursive-research",
     "discovered_in": "ComposioHQ/awesome-claude-skills",
     "status": "unverified_reference",
     "origins": [
       "collection:ComposioHQ/awesome-claude-skills"
+    ]
+  },
+  {
+    "repo": "annenkovlabs/dopamine-talk",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "anteloc/ldraw-nova",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
     ]
   },
   {
@@ -1652,7 +2123,7 @@
   },
   {
     "repo": "anthropics/cwc-long-running-agents",
-    "stars": 704,
+    "stars": 822,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
@@ -1684,6 +2155,14 @@
     ]
   },
   {
+    "repo": "anzy-renlab-ai/pronounce",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "aomi-labs/skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -1698,6 +2177,14 @@
     "origins": [
       "collection:sickn33/agentic-awesome-skills"
     ]
+  },
+  {
+    "repo": "Appllama/appllama-skills",
+    "stars": 6481,
+    "origins": [
+      "search:\"research\" skill in:name,description stars:>=100 archived:false"
+    ],
+    "status": "unverified_reference"
   },
   {
     "repo": "aptratcn/skill-audit",
@@ -1716,7 +2203,47 @@
     "status": "unverified_reference"
   },
   {
+    "repo": "archcore-ai/archcore",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "arcmira/mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "arjun988/blender-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "indexed",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "arla6ka/design.how",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "artemnovitckii/claude-animation-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "aryan007h/agent-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -1740,6 +2267,14 @@
     ]
   },
   {
+    "repo": "ASHR12/iris",
+    "stars": 206,
+    "origins": [
+      "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
+    ],
+    "status": "unverified_reference"
+  },
+  {
     "repo": "ASI2030/Fact-Check-X",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -1748,7 +2283,39 @@
     ]
   },
   {
+    "repo": "ASOScan/aso-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "assaylabdesk-sudo/assay-lite",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Astrmira/Varin",
+    "stars": 248,
+    "origins": [
+      "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
+    ],
+    "status": "unverified_reference"
+  },
+  {
     "repo": "atdy/maoxuan-product-agent",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "auraflaa/yolf",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -1788,6 +2355,14 @@
     ]
   },
   {
+    "repo": "awesome-video-skills/awesome-video-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "awss1i/assay",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -1820,7 +2395,23 @@
     ]
   },
   {
+    "repo": "bartdudzic/keepmacawake",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "baskduf/FableCodex",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "beatra-ai/ai-audiobook-generator-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -1837,6 +2428,14 @@
   },
   {
     "repo": "beatra-ai/ai-image-generator-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "beatra-ai/ai-image-realism-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -1885,6 +2484,14 @@
   },
   {
     "repo": "beatra-ai/ai-product-photography-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "beatra-ai/ai-storyboard-generator-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -1964,7 +2571,47 @@
     ]
   },
   {
+    "repo": "beatra-ai/wechat-article-cover-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "beatra-ai/xiaohongshu-copywriter-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "beatra-ai/xiaohongshu-cover-maker-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "bekservice/Famulor-Skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "benjitaylor/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "best-directories/directory-submission-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -1988,12 +2635,28 @@
     ]
   },
   {
+    "repo": "bittee/packopt-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "blader/humanizer",
-    "stars": 59884,
+    "stars": 85132,
     "origins": [
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
     "status": "unverified_reference"
+  },
+  {
+    "repo": "blockvectra/agent-quickstart",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "bluzername/claude-code-terminal-title",
@@ -2004,7 +2667,23 @@
     ]
   },
   {
+    "repo": "boringmarketer/boring-marketing-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "bosmdavid-gif/dropthehassle-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "bowmark-ai/skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2018,6 +2697,14 @@
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
     "status": "unverified_reference"
+  },
+  {
+    "repo": "brajendrak00068/agentic-ai-video-production",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "browser-act/skills",
@@ -2052,6 +2739,14 @@
     ]
   },
   {
+    "repo": "bumpintopresent/bump-tools-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "busabase/skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -2069,13 +2764,13 @@
   },
   {
     "repo": "bytedance/deer-flow",
-    "stars": 84328,
+    "stars": 86868,
     "origins": [
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
     "status": "verified_candidate",
     "canonical_repo": "bytedance/deer-flow",
-    "commit": "195bf358ca70cbb5431a3da328e5d0238b830e0e",
+    "commit": "e10654b21230cc3ce970de368028bae7e1d6d094",
     "repository_license": "MIT",
     "skill_paths": [
       "skills/public/academic-paper-review/SKILL.md",
@@ -2123,7 +2818,7 @@
       },
       {
         "path": "skills/public/bootstrap/SKILL.md",
-        "blob_sha": "ab328d5fb842a0760b6152ff8b6a3beaddea2112",
+        "blob_sha": "c1ecee8623ff120cab773947ac9af04e369c255b",
         "name": "bootstrap",
         "description": "Generate a personalized SOUL.md through a warm, adaptive onboarding conversation. Trigger when the user wants to create, set up, or initialize their AI partner's identity — e.g., \"create my SOUL.md\", \"bootstrap my agent\", \"set up my AI partner\", \"define who you are\", \"let's do onboarding\", \"personalize this AI\", \"make you mine\", or when a SOUL.md is missing. Also trigger for updates: \"update my SOUL.md\", \"change my AI's personality\", \"tweak the soul\".",
         "frontmatter_issue": null,
@@ -2131,7 +2826,7 @@
       },
       {
         "path": "skills/public/chart-visualization/SKILL.md",
-        "blob_sha": "d7c6358d89e0e8e56c91300bb530c0222864e18c",
+        "blob_sha": "661add59fd14592568f03a7af70c888d644d79aa",
         "name": "chart-visualization",
         "description": "This skill should be used when the user wants to visualize data. It intelligently selects the most suitable chart type from 26 available options, extracts parameters based on detailed specifications, and generates a chart image using a JavaScript script.",
         "frontmatter_issue": null,
@@ -2139,7 +2834,47 @@
       }
     ],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
-    "checked_at": "2026-10-23T14:32:35.013281+00:00"
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
+  },
+  {
+    "repo": "c2g-dev/city2graph",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "cail-io/skipcalls-agent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "caldoai/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "callforme-tel/callforme",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "carbium-sh/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "career-ops-hq/career-ops",
@@ -2149,11 +2884,19 @@
       "collection:sickn33/agentic-awesome-skills",
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
-    "stars": 76754
+    "stars": 91178
+  },
+  {
+    "repo": "CarGod/ai-ui-design-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "cathrynlavery/diagram-design",
-    "stars": 60259,
+    "stars": 84400,
     "origins": [
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
@@ -2161,14 +2904,38 @@
   },
   {
     "repo": "cayu-dev/cayu",
-    "stars": 925,
+    "stars": 974,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
     "status": "unverified_reference"
   },
   {
+    "repo": "cclank/lanshu-create-ai-presenter-video",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "ces107/agent-forge",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "ch040602/mdpr-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "chatcut-inc/agent-plugin",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2185,6 +2952,14 @@
   },
   {
     "repo": "chenli-yy/entropy-box-public",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "cherry-nft/shuffle-social-calendar",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2232,6 +3007,22 @@
     ]
   },
   {
+    "repo": "cis2042/ux3-product-design-harness",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "clagoss/claude-code-para-disenadores",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "CloudAI-X/threejs-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -2257,26 +3048,36 @@
   },
   {
     "repo": "cocoindex-io/cocoindex",
-    "stars": 11744,
+    "stars": 12081,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
     "status": "verified_candidate",
     "canonical_repo": "cocoindex-io/cocoindex",
-    "commit": "7d311e6c50ac760e18d9254d840fd9375fa2eb70",
+    "commit": "845d72493dcc9117a3952d61b7b8eb75b5cb3bbb",
     "repository_license": "Apache-2.0",
     "skill_paths": [
       "skills/cocoindex/SKILL.md",
+      "dev/agent-skills/backport/SKILL.md",
       "dev/agent-skills/cocoindex-diagrams/SKILL.md",
+      "dev/agent-skills/create-release/SKILL.md",
       "dev/agent-skills/target-connector/SKILL.md",
       "dev/agent-skills/upgrade-examples/SKILL.md"
     ],
     "samples": [
       {
         "path": "skills/cocoindex/SKILL.md",
-        "blob_sha": "2af2d71950604495a7a85b291968cd84a04b4994",
+        "blob_sha": "7c56b1c77ab91cb662db8ef68f6308af498b81b3",
         "name": "cocoindex",
         "description": "This skill should be used when building data processing pipelines with CocoIndex, a Python library for incremental data transformation. Use when the task involves processing files/data into databases, creating vector embeddings, building knowledge graphs, ETL workflows, or any data pipeline requiring automatic change detection and incremental updates. CocoIndex is Python-native (supports any Python types), has no DSL, and uses version 1.0.0 or later.",
+        "frontmatter_issue": null,
+        "external_references": false
+      },
+      {
+        "path": "dev/agent-skills/backport/SKILL.md",
+        "blob_sha": "0ef332b1d356ddc092dd25ae489e02c99a73f6e5",
+        "name": "backport",
+        "description": "Backport a merged CocoIndex pull request from main to a release branch (release/X.Y) so that it ships in the next patch release: decide whether it qualifies, cherry-pick with -x in a scratch worktree, resolve conflicts, and land it through a pull request to the release branch. Use whenever the user wants a landed change in a patch release: \"backport #2673\", \"backport this to 1.1\", \"cherry-pick #2660 onto the release branch\", \"get this fix into 1.1.1\".",
         "frontmatter_issue": null,
         "external_references": false
       },
@@ -2287,18 +3088,26 @@
         "description": "This skill should be used when creating, editing, or reviewing inline SVG diagrams for the CocoIndex docs site (anything under docs/src/content/docs/**). It encodes the component-based primitive system under docs/src/components/diagrams/, the palette + shape semantics, the preview-and-verify loop using headless Chrome with the /docs base path, and the pitfalls that cost iterations to discover. Trigger phrases include \"add a diagram to the docs\", \"edit this diagram\", \"replace the SVG in core_concepts\", \"make a diagram for processing_component\", \"check how the diagram looks\".",
         "frontmatter_issue": null,
         "external_references": false
-      },
-      {
-        "path": "dev/agent-skills/target-connector/SKILL.md",
-        "blob_sha": "e5d8d3ca93e8ae6c9d54ef457af4dac749a46179",
-        "name": "target-connector",
-        "description": "This skill should be used when creating a new target connector for CocoIndex to integrate with external systems. It provides guidance on implementing TargetHandler, TargetActionSink, and related types for declarative target state synchronization with change detection and automatic cleanup.",
-        "frontmatter_issue": null,
-        "external_references": false
       }
     ],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
-    "checked_at": "2026-10-23T14:32:35.013281+00:00"
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
+  },
+  {
+    "repo": "cocoindex-io/cocoindex-code",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "cocoindex-io/cocomem",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "codegiveness/kernel-prompt",
@@ -2325,6 +3134,14 @@
     ]
   },
   {
+    "repo": "coduy96/parrotrank-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "coffeefuelbump/csv-data-summarizer-claude-skill",
     "discovered_in": "ComposioHQ/awesome-claude-skills",
     "status": "unverified_reference",
@@ -2334,6 +3151,14 @@
   },
   {
     "repo": "cohesivity-org/cohesivity-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "commentkeyword/agent-toolkit",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2445,6 +3270,22 @@
     ]
   },
   {
+    "repo": "cooleryu/opengeo",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "cooper-email/cooper-email",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "coreyhaines31/marketingskills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -2452,10 +3293,42 @@
       "collection:sickn33/agentic-awesome-skills",
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
-    "stars": 56180
+    "stars": 68907
   },
   {
     "repo": "CosmoBlk/email-marketing-bible",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "coupler-io/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "craftcamp1/mcp-config-guard",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "CrakSEO/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "crazyleg/clearprose-mcp",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2503,8 +3376,16 @@
     ]
   },
   {
+    "repo": "dannymac180/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "datacurve-ai/deep-swe",
-    "stars": 1860,
+    "stars": 1964,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
@@ -2515,7 +3396,15 @@
     "skill_paths": [],
     "samples": [],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
-    "checked_at": "2026-10-23T14:32:35.013281+00:00"
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
+  },
+  {
+    "repo": "datawebot/datawebot-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "davidondrej/skills",
@@ -2526,7 +3415,23 @@
     ]
   },
   {
+    "repo": "dealport-hq/dealport",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "demo112/yunqu-ai-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "deokgoo/artifact-renderer",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2543,13 +3448,13 @@
   },
   {
     "repo": "DietrichGebert/ponytail",
-    "stars": 174473,
+    "stars": 220740,
     "origins": [
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
     "status": "verified_candidate",
     "canonical_repo": "DietrichGebert/ponytail",
-    "commit": "09c434ab73ca43761c5d8b0c5d341926c2fba710",
+    "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
     "repository_license": "MIT",
     "skill_paths": [
       "skills/ponytail-audit/SKILL.md",
@@ -2557,12 +3462,14 @@
       "skills/ponytail-gain/SKILL.md",
       "skills/ponytail-help/SKILL.md",
       "skills/ponytail-review/SKILL.md",
+      "skills/ponytail-task-to-pr/SKILL.md",
       "skills/ponytail/SKILL.md",
       ".openclaw/skills/ponytail-audit/SKILL.md",
       ".openclaw/skills/ponytail-debt/SKILL.md",
       ".openclaw/skills/ponytail-gain/SKILL.md",
       ".openclaw/skills/ponytail-help/SKILL.md",
       ".openclaw/skills/ponytail-review/SKILL.md",
+      ".openclaw/skills/ponytail-task-to-pr/SKILL.md",
       ".openclaw/skills/ponytail/SKILL.md"
     ],
     "samples": [
@@ -2592,10 +3499,34 @@
       }
     ],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
-    "checked_at": "2026-10-23T14:32:35.013281+00:00"
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
+  },
+  {
+    "repo": "dikese411980/hotapi-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "Dimillian/Skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "doomsday-network/doom-pay",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "doomsday-network/doomsday",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2627,6 +3558,22 @@
     "status": "unverified_reference"
   },
   {
+    "repo": "e2e-inc/e2e",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "egbe-ai/marketing-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "ejentum/ejentum-mcp",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -2636,14 +3583,38 @@
   },
   {
     "repo": "ekailabs/contexto",
-    "stars": 619,
+    "stars": 614,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
     "status": "unverified_reference"
   },
   {
+    "repo": "elayadesign/ai-design-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "elementalsouls/Claude-BugHunter",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "elevenyellow/openrouter-vs-jarbird-live",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "eli-alvarado/us-watchlist-alerts",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2671,8 +3642,10 @@
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
-      "collection:sickn33/agentic-awesome-skills"
-    ]
+      "collection:sickn33/agentic-awesome-skills",
+      "search:topic:agent-skills stars:>=100 archived:false"
+    ],
+    "stars": 68835
   },
   {
     "repo": "emory/ASD-AuDHD-PAI-Skills",
@@ -2683,7 +3656,23 @@
     ]
   },
   {
+    "repo": "epistemedeus/x402-data-gateway-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "estevecastells/awesome-copilot",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Explor3Universe/SearchPlus",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2699,6 +3688,22 @@
     ]
   },
   {
+    "repo": "f-o-x11/deed-page-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "f-o-x11/perq-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "f/awesome-chatgpt-prompts",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -2707,7 +3712,63 @@
     ]
   },
   {
+    "repo": "faberlang/faber",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "fclairamb/solidping-plugin",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "features/copilot",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "fengweijun-code/git-sync-push",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "firmkit-ai/firmkit-agent",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "flatkey-ai/flatkey-cli",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "fliclabs/awesome-mcp-and-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "fliclabs/mcpmails-mcp",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2731,7 +3792,39 @@
     ]
   },
   {
+    "repo": "folkkey/agent-commerce-compliance-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "formtracklabs/verifeed-apify-integrations",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "Forward-Future/loop-library",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "founden-bot/peoplesearch-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "fredabila/vidmoat-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2763,6 +3856,68 @@
     ]
   },
   {
+    "repo": "future-agi/omega",
+    "stars": 6887,
+    "origins": [
+      "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
+    ],
+    "status": "verified_candidate",
+    "canonical_repo": "future-agi/omega",
+    "commit": "5b82a030ed72fd9f5fc92b6a71b95264686d288e",
+    "repository_license": "Apache-2.0",
+    "skill_paths": [
+      "skills/omega-core/SKILL.md",
+      "skills/omega-integration-author/SKILL.md",
+      "skills/omega-migrate-from-genkit/SKILL.md",
+      "skills/omega-migrate-from-langchain/SKILL.md",
+      "skills/omega-migrate-from-langgraph/SKILL.md",
+      "skills/omega-migrate-from-mastra/SKILL.md",
+      "skills/omega-migrate-from-openai-agents/SKILL.md",
+      "skills/omega-migrate-from-vercel-ai-sdk/SKILL.md",
+      "examples/docs/integrations/ix2/packs/support-pack/escalations/SKILL.md",
+      "examples/docs/integrations/ix2/packs/support-pack/refunds/SKILL.md",
+      "examples/docs/integrations/tools/it1/skills/skill-pack/escalations/SKILL.md",
+      "examples/docs/integrations/tools/it1/skills/skill-pack/refunds/SKILL.md",
+      "examples/docs/tutorials/agent-skills/challenges/paid-orders-only/SKILL.md",
+      "examples/docs/tutorials/agent-skills/skills/paid-orders-only/SKILL.md",
+      "examples/docs/tutorials/agent-skills/skills/sales-analytics/SKILL.md",
+      "examples/docs/tutorials/agent-skills/skills/sql-style/SKILL.md",
+      "examples/docs/tutorials/share-your-agent/skills/placeholders/SKILL.md",
+      "hub/support-skill-pack/skills/close-ticket/SKILL.md",
+      "hub/support-skill-pack/skills/escalations/SKILL.md",
+      "hub/support-skill-pack/skills/refunds/SKILL.md",
+      "packages/hub/template/skill/skills/example-skill/SKILL.md"
+    ],
+    "samples": [
+      {
+        "path": "skills/omega-core/SKILL.md",
+        "blob_sha": "c4e5011c59e43ac00f8a097df63fb0f185943da7",
+        "name": "omega-core",
+        "description": "Build, run and test agents with Omega, the TypeScript agent framework (@future-agi/omega-sdk, @future-agi/omega-core, @future-agi/omega CLI; workspace names @omega/sdk and @omega/core inside a monorepo checkout). Use it when writing or changing code that imports @future-agi/omega-sdk, @future-agi/omega-core, @future-agi/omega-*, @omega/sdk, or @omega/core, or when choosing how to run an agent (runAgent, createOmega, omega run, a governed agent process). Also use it to switch model providers with vendor:model strings, or to test an agent with no API key.",
+        "frontmatter_issue": null,
+        "external_references": true
+      },
+      {
+        "path": "skills/omega-integration-author/SKILL.md",
+        "blob_sha": "666b043a6c56940bb07df126ef244a25a6e3c518",
+        "name": "omega-integration-author",
+        "description": "Add or document an Omega integration, such as a model provider, a memory backend, or a realtime, robotics or workflow runtime provider. It runs the conformance kit, writes a keyless tested example, fills the integration page template and picks the evidence badge the tests support. Use when writing or reviewing an integration or its page under docs/public-docs/integrations/.",
+        "frontmatter_issue": null,
+        "external_references": true
+      },
+      {
+        "path": "skills/omega-migrate-from-genkit/SKILL.md",
+        "blob_sha": "ddeb415944398cd065c4fada1c90288acb355c5e",
+        "name": "omega-migrate-from-genkit",
+        "description": "Port a Genkit for JavaScript project (genkit(), defineTool, generate with tools, defineFlow, definePrompt, interrupts, chat sessions) to Omega, one working path at a time, with a keyless test for each port. Use when a project imports from \"genkit\" or \"@genkit-ai/*\" and the task is to move it to Omega, or to compare the two.",
+        "frontmatter_issue": null,
+        "external_references": true
+      }
+    ],
+    "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
+  },
+  {
     "repo": "gadievron/raptor",
     "stars": 3936,
     "origins": [
@@ -2771,15 +3926,162 @@
     "status": "unverified_reference"
   },
   {
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "indexed",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "GaosCode/PlanWeave",
-    "stars": 420,
+    "stars": 465,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
     "status": "unverified_reference"
   },
   {
+    "repo": "garrytan/gstack",
+    "stars": 146119,
+    "origins": [
+      "search:topic:agent-skills stars:>=100 archived:false"
+    ],
+    "status": "verified_candidate",
+    "canonical_repo": "garrytan/gstack",
+    "commit": "09b19ebef0fdc27fa24251459a1b30035416491e",
+    "repository_license": "MIT",
+    "skill_paths": [
+      "SKILL.md",
+      "autoplan/SKILL.md",
+      "benchmark-models/SKILL.md",
+      "benchmark/SKILL.md",
+      "browse/SKILL.md",
+      "browser-skills/hackernews-frontpage/SKILL.md",
+      "build-check/SKILL.md",
+      "canary/SKILL.md",
+      "captain/SKILL.md",
+      "capy/skill/gstack/SKILL.md",
+      "careful/SKILL.md",
+      "ci-audit/SKILL.md",
+      "codex/SKILL.md",
+      "complexity-killer/SKILL.md",
+      "context-restore/SKILL.md",
+      "context-save/SKILL.md",
+      "design-consultation/SKILL.md",
+      "design-html/SKILL.md",
+      "design-motion/SKILL.md",
+      "design-shotgun/SKILL.md",
+      "design-taste/SKILL.md",
+      "deslop-shared-libs/SKILL.md",
+      "devex-review/SKILL.md",
+      "diagram/SKILL.md",
+      "digital-twin/SKILL.md",
+      "document-generate/SKILL.md",
+      "document-release/SKILL.md",
+      "eval-plan/SKILL.md",
+      "freeze/SKILL.md",
+      "gstack-upgrade/SKILL.md",
+      "guard/SKILL.md",
+      "health/SKILL.md",
+      "ios-clean/SKILL.md",
+      "ios-design-review/SKILL.md",
+      "ios-fix/SKILL.md",
+      "ios-qa/SKILL.md",
+      "ios-sync/SKILL.md",
+      "land-and-deploy/SKILL.md",
+      "landing-report/SKILL.md",
+      "learn/SKILL.md",
+      "make-pdf/SKILL.md",
+      "merge-queue/SKILL.md",
+      "modernize/SKILL.md",
+      "office-hours/SKILL.md",
+      "open-gstack-browser/SKILL.md",
+      "openclaw/skills/gstack-openclaw-ceo-review/SKILL.md",
+      "openclaw/skills/gstack-openclaw-office-hours/SKILL.md",
+      "openclaw/skills/gstack-openclaw-retro/SKILL.md",
+      "pair-agent/SKILL.md",
+      "plan-ceo-review/SKILL.md",
+      "plan-design-review/SKILL.md",
+      "plan-devex-review/SKILL.md",
+      "plan-eng-review/SKILL.md",
+      "plan-tune/SKILL.md",
+      "port/SKILL.md",
+      "qm/sandbox/skills/gstack-plan/SKILL.md",
+      "qm/sandbox/skills/gstack-review/SKILL.md",
+      "retro/SKILL.md",
+      "review/SKILL.md",
+      "runaway-stopper/SKILL.md",
+      "scrape/SKILL.md",
+      "setup-browser-cookies/SKILL.md",
+      "setup-deploy/SKILL.md",
+      "setup-gbrain/SKILL.md",
+      "ship/SKILL.md",
+      "skillify/SKILL.md",
+      "spec/SKILL.md",
+      "sync-gbrain/SKILL.md",
+      "test-audit/SKILL.md",
+      "test/fixtures/context-bill/tree-a/alpha/SKILL.md",
+      "test/fixtures/context-bill/tree-a/beta/SKILL.md",
+      "ubicloud/SKILL.md",
+      "unfreeze/SKILL.md",
+      "write-skill/SKILL.md"
+    ],
+    "samples": [
+      {
+        "path": "SKILL.md",
+        "blob_sha": "e3eb8edd5e7c3ebaf43003528d32a6ccd57b97e8",
+        "name": "gstack",
+        "description": "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
+        "frontmatter_issue": null,
+        "external_references": false
+      },
+      {
+        "path": "autoplan/SKILL.md",
+        "blob_sha": "31f386a9ca4cbc640ab5d932cfc8a31f9f582132",
+        "name": "autoplan",
+        "description": "One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model. Use for: autoplan, review plan. (gstack)",
+        "frontmatter_issue": null,
+        "external_references": false
+      },
+      {
+        "path": "benchmark-models/SKILL.md",
+        "blob_sha": "05ec36dfc22d3c5126819436fad011cc60249487",
+        "name": "benchmark-models",
+        "description": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
+        "frontmatter_issue": null,
+        "external_references": false
+      }
+    ],
+    "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
+  },
+  {
+    "repo": "gdfsdjj145/awesome-game-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "gdfsdjj145/starveil-comic-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "Genefold/arrowspace-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "getchordlabs/chord",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2803,6 +4105,14 @@
     ]
   },
   {
+    "repo": "gmvdotdev/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "gokapso/agent-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -2812,7 +4122,7 @@
   },
   {
     "repo": "golutra/golutra",
-    "stars": 3862,
+    "stars": 3894,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
@@ -2826,7 +4136,23 @@
     "checked_at": "2026-10-23T14:32:35.013281+00:00"
   },
   {
+    "repo": "gomarble-ai/marketing-agent",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "gongdear/cline-pilot",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "goodygoodygoody/projectnoosphere",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2859,7 +4185,7 @@
   },
   {
     "repo": "gotalab/cc-sdd",
-    "stars": 3736,
+    "stars": 3823,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
@@ -2867,11 +4193,19 @@
   },
   {
     "repo": "graniet/kheish",
-    "stars": 217,
+    "stars": 211,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
     "status": "unverified_reference"
+  },
+  {
+    "repo": "gridpin/gridpin",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "guanyang/antigravity-skills",
@@ -2882,7 +4216,39 @@
     ]
   },
   {
+    "repo": "guerrier-florian/eu-web-compliance",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "guerrier-florian/wp-acf-to-blocks",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "gusgordon/ignav-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "hafiz-actyte/idea-autopsy",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "hangry-software/visual-diff-gate-lite",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2906,6 +4272,54 @@
     ]
   },
   {
+    "repo": "harborrank/harborrank-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "harshmaur/apify-facebook-ads-library-scraper",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "harshmaur/apify-linkedin-jobs-scraper",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "harshmaur/apify-reddit-scraper-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "harshmaur/apify-tiktok-scraper",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "harshmaur/apify-youtube-transcript-scraper",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "HasData/hasdata-cli",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -2922,7 +4336,63 @@
     ]
   },
   {
+    "repo": "hayat-nextoriainfotech/social-media-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "hboon/linkbunny-agent-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "healthvietnam/healthvietnam.com",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "helloo1568/slidemuse",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "HEOJUNFO/ai-film-crew",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "hermes-labs-ai/eval-coverage-check",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "hermes-labs-ai/hermes-blind",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "hermes-labs-ai/hermes-rubric",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2938,12 +4408,38 @@
     ]
   },
   {
+    "repo": "hermes-labs-ai/little-canary",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "hesreallyhim/awesome-claude-code",
     "stars": 56318,
     "origins": [
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
     "status": "unverified_reference"
+  },
+  {
+    "repo": "heydamir/unslop",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "indexed",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "heygen-com/hyperframes",
+    "stars": 115207,
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills",
+      "search:topic:agent-skills stars:>=100 archived:false"
+    ],
+    "status": "unverified_reference",
+    "discovered_in": "sickn33/agentic-awesome-skills"
   },
   {
     "repo": "heyneuron/flowhunt-skill",
@@ -2954,12 +4450,44 @@
     ]
   },
   {
+    "repo": "heyvhuang/copybook-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "hithink-tech-org/thsfund-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "hkust-nlp/Toolathlon",
-    "stars": 504,
+    "stars": 527,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
     "status": "unverified_reference"
+  },
+  {
+    "repo": "hoplittlebunny/write-like-me",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "htdt/godogen",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "huggingface/skills",
@@ -2971,6 +4499,14 @@
   },
   {
     "repo": "huifer/WellAlly-health",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "huyanxius/logo-to-stickers",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -2994,6 +4530,166 @@
     ]
   },
   {
+    "repo": "hyper-elements/hyper-elements",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/ad-video-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/data-animation-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/ecommerce-video-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/explainer-video-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/freelance-motion-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/generative-illustration-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/javascript-animation-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/kinetic-typography-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/manim-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/map-animation-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/motion-design-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/motion-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/talking-head-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/text-message-video-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/tiktok-video-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/web-animation-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/webgl-animation-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "iart-ai/youtube-video-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "ibelick/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "ibelick/ui-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -3002,14 +4698,46 @@
     ]
   },
   {
+    "repo": "ichenpipi/task-archive",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "igamingsychov/second-deposit-igaming",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "igamingsychov/watch-igaming",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Illyism/seo-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "Imbad0202/academic-research-skills",
-    "stars": 53570,
+    "stars": 62008,
     "origins": [
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
     "status": "verified_candidate",
     "canonical_repo": "Imbad0202/academic-research-skills",
-    "commit": "5a1a5a687602c79c31b1ab8603ebcf8de65a9579",
+    "commit": "5eb1e98ca6b98bbf47069ef25896ec1c675ea070",
     "repository_license": "NOASSERTION",
     "skill_paths": [
       "academic-paper-reviewer/SKILL.md",
@@ -3021,7 +4749,7 @@
     "samples": [
       {
         "path": "academic-paper-reviewer/SKILL.md",
-        "blob_sha": "c277a392721272688a5ba1133b5428e7df66a349",
+        "blob_sha": "423ea025b444ffd6f5d968dabe521e3660ab630d",
         "name": "academic-paper-reviewer",
         "description": "Multi-perspective academic paper review with dynamic reviewer personas. Runs a 5-seat, role-separated review panel (Journal-Fit Reviewer + 3 peer-review roles + Devil's Advocate) with field-specific expertise; role separation is not a claim of independent error processes. Supports full review, re-review (verification), quick assessment, methodology focus, Socratic guided, and calibration modes. Triggers on: review paper, peer review, manuscript review, referee report, review my paper, critique paper, simulate review, editorial review, calibrate reviewer, reviewer calibration, measure reviewer accuracy, 審查論文, 論文審查, 模擬審查, 同儕審查, 幫我審這篇, 以審查人角度評估, 審查者校準, 논문 심사, 동료 심사, 모의 심사, 심사자 관점에서 평가, 심사자 보정, revisar artículo, revisión entre pares, revisión de manuscrito, informe de árbitro, revisa mi artículo, criticar artículo, simular revisión, revisión editorial, calibrar revisor.",
         "frontmatter_issue": null,
@@ -3029,15 +4757,15 @@
       },
       {
         "path": "academic-paper/SKILL.md",
-        "blob_sha": "520d2f25e5d0b3d1890102e10965b792d9329313",
+        "blob_sha": "b2474dcdf6c23c5c5287bd7b7d4d12192e65df38",
         "name": "academic-paper",
-        "description": "12-agent academic paper writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
+        "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 修改論文, 改論文的一段, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
         "frontmatter_issue": null,
         "external_references": true
       },
       {
         "path": "academic-pipeline/SKILL.md",
-        "blob_sha": "63a277b8c9681d7d5c55bd3ce8352da21025600f",
+        "blob_sha": "e0a766ed3d49868065870cda8ede7b3d698e07b0",
         "name": "academic-pipeline",
         "description": "Orchestrator for the full academic research pipeline: research -> write -> integrity check -> review -> revise -> re-review -> re-revise -> final integrity check -> finalize. Coordinates deep-research, academic-paper, and academic-paper-reviewer into a seamless 10-stage workflow with mandatory, coverage-bounded integrity checks, two-stage peer review, and auditable quality-assurance artifacts. Triggers on: academic pipeline, research to paper, full paper workflow, paper pipeline, end-to-end paper, research-to-publication, complete paper workflow, 연구부터 논문까지, 연구 주제 설정부터 논문 완성까지, 논문 전체 워크플로, flujo de trabajo académico, investigación a artículo, flujo completo de artículo, pipeline de investigación completa, publicación de investigación, flujo de trabajo completo del artículo.",
         "frontmatter_issue": null,
@@ -3045,18 +4773,42 @@
       }
     ],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
-    "checked_at": "2026-10-23T14:32:35.013281+00:00"
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
   },
   {
     "repo": "Imbad0202/academic-research-skills-codex",
-    "stars": 13393,
+    "stars": 16198,
     "origins": [
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
     "status": "unverified_reference"
   },
   {
+    "repo": "imuratalpay/ghost-cursor",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "imuratalpay/ui-diff",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "Instant-Expert/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "intellifor/save-conversation",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3073,7 +4825,7 @@
   },
   {
     "repo": "Intelligent-Internet/zenith",
-    "stars": 375,
+    "stars": 428,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
@@ -3088,6 +4840,14 @@
     "status": "unverified_reference"
   },
   {
+    "repo": "InternScience/SageAgent",
+    "stars": 1485,
+    "origins": [
+      "search:\"long-horizon\" agent in:name,description archived:false"
+    ],
+    "status": "unverified_reference"
+  },
+  {
     "repo": "iradoweck/antigravity-awesome-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -3096,7 +4856,47 @@
     ]
   },
   {
+    "repo": "isokron-ai/mcp-writecheck-action",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "jackjin1997/ClawForge",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "jackpas23/pitstop",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Jakeschincariol/instagram-agent-skill",
+    "stars": 14649,
+    "origins": [
+      "search:\"research\" skill in:name,description stars:>=100 archived:false"
+    ],
+    "status": "unverified_reference"
+  },
+  {
+    "repo": "jakubkrehel/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "jangtrinh/design-os",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3120,7 +4920,39 @@
     ]
   },
   {
+    "repo": "jcamara-oink/bebee-mcp-docs",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "JDDavenport/context-kit",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "jeremy665/AI-SEO-Agent",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "jeremy665/au-compliance-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "jgsystemsconsulting/jgs-se-knowledge-packs",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3136,7 +4968,31 @@
     ]
   },
   {
+    "repo": "joenayer/computer-use-mini",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "johnisanerd/claude-skill-find-similar-jobs",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "jonathimer/devmarketing-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "jooliperbush/foliyo-mcp",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3177,7 +5033,23 @@
     ]
   },
   {
+    "repo": "juneyaooo/rea-video",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "JunsW/feature-track",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "justluan1/paper-research",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3209,6 +5081,14 @@
     ]
   },
   {
+    "repo": "kasovy/neverapply-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "Kench001/antigravity-awesome-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -3225,6 +5105,22 @@
     ]
   },
   {
+    "repo": "keviniscool-boy/onboard",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "kevinmmiddleton/unpaid-intern",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "kimtth/agent-pptify-kit",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -3233,7 +5129,63 @@
     ]
   },
   {
+    "repo": "kingsleyonoh/spanne-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "kirakila7/dsh-oceandive",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "kirakila7/git-brief",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "kirandai/veida-image-studio",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "klingai-tech/claude-plugin",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "klingai-tech/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "kotobuki09/instructree",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Krexa-xyz/skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3273,7 +5225,55 @@
     ]
   },
   {
+    "repo": "lambdatest/embody",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "lanadenisehuertas/design-research-check",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "leadsets/leadsets-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "leonardomso/33-js-concepts",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "leonevo1103/siever",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "leonevo1103/surfaceloom",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Leonxlnx/cinetic",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3283,12 +5283,62 @@
   {
     "repo": "Leonxlnx/taste-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
-    "status": "unverified_reference",
+    "status": "verified_candidate",
     "origins": [
       "collection:sickn33/agentic-awesome-skills",
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
-    "stars": 101451
+    "stars": 134360,
+    "canonical_repo": "Leonxlnx/taste-skill",
+    "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
+    "repository_license": "MIT",
+    "skill_paths": [
+      "skills/taste-copywriting/SKILL.md",
+      "skills/taste-skill/SKILL.md",
+      "skills/taste-skill/subskills/brand-mark/SKILL.md",
+      "skills/taste-skill/subskills/character/SKILL.md",
+      "skills/taste-skill/subskills/data-picture/SKILL.md",
+      "skills/taste-skill/subskills/illustrate/SKILL.md",
+      "skills/taste-skill/subskills/image-direction/SKILL.md",
+      "skills/taste-skill/subskills/index/SKILL.md",
+      "skills/taste-skill/subskills/mascot/SKILL.md",
+      "skills/taste-skill/subskills/objects/SKILL.md",
+      "skills/taste-skill/subskills/operations/SKILL.md",
+      "skills/taste-skill/subskills/photographic/SKILL.md",
+      "skills/taste-skill/subskills/print/SKILL.md",
+      "skills/taste-skill/subskills/signal/SKILL.md",
+      "skills/taste-skill/subskills/space/SKILL.md",
+      "skills/taste-skill/subskills/type/SKILL.md",
+      "skills/taste-skill/subskills/workspace/SKILL.md"
+    ],
+    "samples": [
+      {
+        "path": "skills/taste-copywriting/SKILL.md",
+        "blob_sha": "a58eb576c3fdbbbc4e00be518e1ee9751dfd1df7",
+        "name": "taste-copywriting",
+        "description": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design skill.",
+        "frontmatter_issue": null,
+        "external_references": false
+      },
+      {
+        "path": "skills/taste-skill/SKILL.md",
+        "blob_sha": "8d88f6903b6d34ff9f8dcfe7e21e1475b59b76b8",
+        "name": "design-taste-frontend",
+        "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check.",
+        "frontmatter_issue": null,
+        "external_references": false
+      },
+      {
+        "path": "skills/taste-skill/subskills/brand-mark/SKILL.md",
+        "blob_sha": "5f68c48f3b2f75008ef72c3e539520c1d9164dfb",
+        "name": "taste-brand-mark",
+        "description": "Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity.",
+        "frontmatter_issue": null,
+        "external_references": false
+      }
+    ],
+    "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
   },
   {
     "repo": "Leonxlnx/unlazy",
@@ -3308,6 +5358,22 @@
   },
   {
     "repo": "lewiswigmore/agent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "limecrawl/social-data-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "lliu56/minicut-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3394,7 +5460,95 @@
     "checked_at": "2026-10-23T14:32:35.013281+00:00"
   },
   {
+    "repo": "luca-blight/shapers-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "ludditenoti-maker/nameio-plugin",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "lumifyai/sports-intelligence-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "lumiogames/vibe-game-publishing",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "luoyuctl/agenttrace",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "lusor-ai/plugins",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "lusor-ai/rexphone",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "lydiatools/show-the-change",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "maaduukaar/opencli-ai-chats",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "macswarm/ios-agent-kit",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "magichourhq/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "magicuidesign/magicui",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3410,7 +5564,47 @@
     ]
   },
   {
+    "repo": "MakersMCP/makersmcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Makson179/Bello",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "maleksaadi0109/hyprfedora",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "mariostheof/pc-parts-sold-prices",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "mariostosic0806/billing-watchdog",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "mary4beauty/mary4beauty-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3427,7 +5621,7 @@
   },
   {
     "repo": "Master-cai/Research-Paper-Writing-Skills",
-    "stars": 7741,
+    "stars": 9264,
     "origins": [
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
@@ -3466,7 +5660,31 @@
     ]
   },
   {
+    "repo": "memories-ai-labs/luci-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "merabtinenadirb-png/no-free-work",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "merc1305/findMate",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "mesmerlord/lurkapi-claude-plugin",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3515,13 +5733,13 @@
   },
   {
     "repo": "microsoft/CUAWright",
-    "stars": 6067,
+    "stars": 6136,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
     "status": "verified_candidate",
     "canonical_repo": "microsoft/CUAWright",
-    "commit": "ff44a0524e0812b69814efcec5e583f0d8cdde0c",
+    "commit": "35dbcf389ce2d9a77eb22f539c79a1274ea53559",
     "repository_license": "MIT",
     "skill_paths": [
       "skills/cuawright-web/SKILL.md"
@@ -3537,7 +5755,7 @@
       }
     ],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
-    "checked_at": "2026-10-23T14:32:35.013281+00:00"
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
   },
   {
     "repo": "microsoft/skills",
@@ -3546,6 +5764,22 @@
     "origins": [
       "collection:sickn33/agentic-awesome-skills"
     ]
+  },
+  {
+    "repo": "mikaozhao-dot/hardfence",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "mikubaka88/CCFA-Skills",
+    "stars": 5731,
+    "origins": [
+      "search:\"research\" skill in:name,description stars:>=100 archived:false"
+    ],
+    "status": "unverified_reference"
   },
   {
     "repo": "milkomida77/guardian-agent-prompts",
@@ -3557,14 +5791,54 @@
   },
   {
     "repo": "mims-harvard/AutoScientists",
-    "stars": 780,
+    "stars": 812,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
     "status": "unverified_reference"
   },
   {
+    "repo": "minicoursegenerator/edu-role-play",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "minicoursegenerator/product-tour",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "minicoursegenerator/scorm-packager",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "MiniMax-AI/cli",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "mirabase/mirabase",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "mirabase/skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3580,8 +5854,16 @@
     ]
   },
   {
+    "repo": "mksd0398/nitrogen",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "mkurman/zorai",
-    "stars": 325,
+    "stars": 329,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
@@ -3597,11 +5879,27 @@
   },
   {
     "repo": "moazbuilds/CodeMachine-CLI",
-    "stars": 2515,
+    "stars": 2519,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
     "status": "unverified_reference"
+  },
+  {
+    "repo": "mobbin/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "mobilebox-dev/mobilebox",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "Modellix/modellix-plugin",
@@ -3612,7 +5910,23 @@
     ]
   },
   {
+    "repo": "moh4696/open-3d-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "MohamedAbdallah-14/unslop",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "mohamedalani/mimikflow-mcp",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3636,7 +5950,63 @@
     ]
   },
   {
+    "repo": "moneysuperai/didyouread",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "monte-carlo-data/mc-agent-toolkit",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "moonetix/revenue-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "moooai/movie-coupon",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "moooai/obtain-coupons-all-in-one",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "moooai/parcel-coupon",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "moooai/takeout-coupon",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "moooai/trip-coupon",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3651,45 +6021,48 @@
       "collection:sickn33/agentic-awesome-skills",
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
-    "stars": 370917,
+    "stars": 513161,
     "canonical_repo": "morluto/rea",
-    "commit": "99d2d7ad22bcbd780919760008aba6a88e7d1077",
+    "commit": "a6127362aa1358a3c620d1f868a5fdf5d0338f9f",
     "repository_license": "MIT",
     "skill_paths": [
       ".agents/skills/rea-analysis-optimization/SKILL.md",
+      ".agents/skills/rea-artifact-format/SKILL.md",
+      ".agents/skills/rea-bug-fix/SKILL.md",
       ".agents/skills/rea-changelog-update/SKILL.md",
       ".agents/skills/rea-ci-tests-audit/SKILL.md",
       ".agents/skills/rea-tool-design/SKILL.md",
-      ".agents/skills/reverse-engineer-anything/SKILL.md"
+      ".agents/skills/reverse-engineer-anything/SKILL.md",
+      ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md"
     ],
     "samples": [
       {
         "path": ".agents/skills/rea-analysis-optimization/SKILL.md",
-        "blob_sha": "e5fdc4f32299ab49688b2a7f8d0dbea81f7d9a2b",
+        "blob_sha": "e61f0faf733d0b93c4a944b294b359ce1620506c",
         "name": "rea-analysis-optimization",
         "description": "Optimize REA providers and shared analysis workflows for agent context, latency, CPU, and memory while preserving correctness and Evidence. Use for analysis bottlenecks and cache or query design; CI/test-suite optimization belongs to rea-ci-tests-audit.",
         "frontmatter_issue": null,
         "external_references": true
       },
       {
-        "path": ".agents/skills/rea-changelog-update/SKILL.md",
-        "blob_sha": "d45f226383eb7c12ff2b39e54b387266b034455a",
-        "name": "rea-changelog-update",
-        "description": "Prepare or rewrite REA release changelogs and GitHub release notes from pinned Git history, with verified contributor thanks and Release Please synchronization.",
+        "path": ".agents/skills/rea-artifact-format/SKILL.md",
+        "blob_sha": "711d75d51ad4d8157a51da71ddb461f64cc88d40",
+        "name": "rea-artifact-format",
+        "description": "Add or change a file format that inspect_artifact recognizes and extract_artifact extracts, such as a firmware image, ROM or compiled program container; not for provider-backed native analysis.",
         "frontmatter_issue": null,
         "external_references": true
       },
       {
-        "path": ".agents/skills/rea-ci-tests-audit/SKILL.md",
-        "blob_sha": "4d7b44bf5c78bd5208118949118d85bfb60bc0a1",
-        "name": "rea-ci-tests-audit",
-        "description": "Audit REA CI and test suites for correctness, fixture drift, false passes, and measured performance; use for suite or workflow investigations and efficiency changes, rather than ordinary feature testing or a single test failure.",
+        "path": ".agents/skills/rea-bug-fix/SKILL.md",
+        "blob_sha": "d5436267d2c9552727c71594d423a66fd9916312",
+        "name": "rea-bug-fix",
+        "description": "Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new features or suite-wide CI audits.",
         "frontmatter_issue": null,
         "external_references": true
       }
     ],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
-    "checked_at": "2026-10-23T14:32:35.013281+00:00"
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
   },
   {
     "repo": "morsechimwai/lemmaly",
@@ -3700,7 +6073,55 @@
     ]
   },
   {
+    "repo": "motsell/compose-check",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "move37-com/remynd-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "movekit-dev/agent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "moxclaw/fork-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "mrbizarro/phosphene-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "mrprewsh/seo-aeo-engine",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "mrvishal2k2/ats-job-hunter",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3749,13 +6170,14 @@
   },
   {
     "repo": "mvanhorn/last30days-skill",
-    "stars": 65186,
+    "stars": 88233,
     "origins": [
-      "search:\"research\" skill in:name,description stars:>=100 archived:false"
+      "search:\"research\" skill in:name,description stars:>=100 archived:false",
+      "search:topic:agent-skills stars:>=100 archived:false"
     ],
     "status": "verified_candidate",
     "canonical_repo": "mvanhorn/last30days-skill",
-    "commit": "f3cd06a620e385ce15109ed6d3b70fc20c89eccc",
+    "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb",
     "repository_license": "MIT",
     "skill_paths": [
       "skills/last30days/SKILL.md"
@@ -3763,15 +6185,15 @@
     "samples": [
       {
         "path": "skills/last30days/SKILL.md",
-        "blob_sha": "f443c8123ce1a69b9e7133f61b0a6b442f3b1418",
+        "blob_sha": "d76fc309e5a21b2589f1286b2d8fbea7c6b2010a",
         "name": "last30days",
-        "description": "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose broken or missing sources.",
+        "description": "Research the last 30 days; doctor diagnoses broken sources.",
         "frontmatter_issue": null,
-        "external_references": true
+        "external_references": false
       }
     ],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
-    "checked_at": "2026-10-23T14:32:35.013281+00:00"
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
   },
   {
     "repo": "mycelos-ai/bumblebee-skill",
@@ -3830,15 +6252,63 @@
     ]
   },
   {
+    "repo": "neurophant/punchtape",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "neurosymbolic-ai/open-medical-reasoning",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "neutral-stage/gmail-mcp-server",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "nexu-io/open-design",
-    "stars": 103526,
+    "stars": 113770,
     "origins": [
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
     "status": "unverified_reference"
   },
   {
+    "repo": "nia-teams/agent-bridge",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "nickdesi/ZipAI",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "nileshkr9919/ai-film-production",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "nitrosend/claude",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3854,12 +6324,28 @@
     ]
   },
   {
+    "repo": "noamshorts22-prog/usage-engineer",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "NotMyself/claude-win11-speckit-update-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
       "collection:sickn33/agentic-awesome-skills"
     ]
+  },
+  {
+    "repo": "NousResearch/hermes-agent-self-evolution",
+    "stars": 6163,
+    "origins": [
+      "search:\"research\" skill in:name,description stars:>=100 archived:false"
+    ],
+    "status": "unverified_reference"
   },
   {
     "repo": "nowork-studio/NotFair",
@@ -3912,7 +6398,7 @@
   },
   {
     "repo": "Omni-Interaction-Gander/Omni-Interaction-Agent",
-    "stars": 556,
+    "stars": 585,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
@@ -3920,6 +6406,14 @@
   },
   {
     "repo": "onkarbadve/agy-auto",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "open-data-benchmarks/skillchk",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3959,7 +6453,23 @@
     ]
   },
   {
+    "repo": "openclips/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "opencode-ai/opencode",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "openhook-dev/openhook-inbox",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -3983,8 +6493,16 @@
     ]
   },
   {
+    "repo": "opvia/gxp-agent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "Orchestra-Research/AI-Research-SKILLs",
-    "stars": 13875,
+    "stars": 15495,
     "origins": [
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
@@ -4058,16 +6576,48 @@
     "checked_at": "2026-10-23T14:32:35.013281+00:00"
   },
   {
+    "repo": "Outreachgenie/outreachgenie-linkedin-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "PageAI-Pro/ralph-loop",
-    "stars": 328,
+    "stars": 362,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
     "status": "unverified_reference"
   },
   {
+    "repo": "pangolin-spg/openclaw-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "panniantong/agent-reach",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "indexed",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "paperandbeyond23-gif/restosignals-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "paperclipai/paperclip",
-    "stars": 106449,
+    "stars": 124874,
     "origins": [
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
@@ -4190,7 +6740,7 @@
   },
   {
     "repo": "pat-jj/harness-1",
-    "stars": 1023,
+    "stars": 1027,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
@@ -4198,6 +6748,38 @@
   },
   {
     "repo": "Pazificateur69/tokenleak",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "pbakaus/impeccable",
+    "stars": 131874,
+    "origins": [
+      "search:topic:agent-skills stars:>=100 archived:false"
+    ],
+    "status": "unverified_reference"
+  },
+  {
+    "repo": "perrinyong/awesome-cli-for-agents",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "petergpt/cpp-3d-styles",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "petz00711/fair-value-calculator-mcp",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4213,7 +6795,23 @@
     ]
   },
   {
+    "repo": "phuryn/product-engineering",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "pilot-protocol/pilotprotocol",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "pixeltable/pixeltable-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4237,12 +6835,28 @@
     ]
   },
   {
+    "repo": "polyuiislab-org/infiAgent",
+    "stars": 1189,
+    "origins": [
+      "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
+    ],
+    "status": "unverified_reference"
+  },
+  {
     "repo": "polyuiislab/infiAgent",
     "stars": 1188,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
     "status": "unverified_reference"
+  },
+  {
+    "repo": "posteady-com/claude-plugin",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "Pranav-Nexus/antigravity-skill-porter",
@@ -4261,19 +6875,30 @@
     ]
   },
   {
+    "repo": "prefy-ai/portable-agent-memory",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "PrimeIntellect-ai/prime-agent",
-    "stars": 22281,
+    "stars": 23340,
     "origins": [
       "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
     ],
     "status": "verified_candidate",
     "canonical_repo": "PrimeIntellect-ai/prime-agent",
-    "commit": "71beca9478f552dc6fc898bba9685f9ce00515cf",
+    "commit": "1e2bfc6b204c0e788a5d029886ce68ce9935b8fa",
     "repository_license": "NOASSERTION",
     "skill_paths": [
       "skills/agent-message/SKILL.md",
       "skills/agent-observe/SKILL.md",
+      "skills/apply-patch/SKILL.md",
+      "skills/artifact/SKILL.md",
       "skills/attach-image/SKILL.md",
+      "skills/attach-video/SKILL.md",
       "skills/compact/SKILL.md",
       "skills/edit/SKILL.md",
       "skills/factory/SKILL.md",
@@ -4282,13 +6907,14 @@
       "skills/prime-intellect/SKILL.md",
       "skills/refine/SKILL.md",
       "skills/rlm-heartbeat/SKILL.md",
+      "skills/rlm-review-evidence/SKILL.md",
       "skills/skill-creator/SKILL.md",
       "skills/websearch/SKILL.md"
     ],
     "samples": [
       {
         "path": "skills/agent-message/SKILL.md",
-        "blob_sha": "00a7a0f75ae7978d436a5cb66fdd51399291d52d",
+        "blob_sha": "ddb47098691b5ad76c09703f0236208d8c3e2590",
         "name": "agent-message",
         "description": "Message an agent's parent, siblings, or direct children through the daemon. Discover reachable agents with agent_observe.list_agents, then send direct text without spoofing sender identity.",
         "frontmatter_issue": null,
@@ -4296,26 +6922,50 @@
       },
       {
         "path": "skills/agent-observe/SKILL.md",
-        "blob_sha": "28ccac0dba8bc21d2adc4a6db36bfc471f35a935",
+        "blob_sha": "00c8efc2c7802da2a12953334a165f5ee0a88110",
         "name": "agent-observe",
         "description": "Read-only roster and observation of an agent's parent, siblings, and direct children. Use to discover reachable agents and to inspect family status and bounded recent-message previews without mutating sessions.",
         "frontmatter_issue": null,
         "external_references": false
       },
       {
-        "path": "skills/attach-image/SKILL.md",
-        "blob_sha": "db6c10faf1d4c04083f85599b67d65b1c63f7786",
-        "name": "attach-image",
-        "description": "Load an on-disk image (PNG, JPEG, GIF, WebP) into the model's context as a viewable attachment so the model can directly SEE it — for screenshots, diagrams, charts, photos, or scanned pages. Use this when you need to perceive an image's visual contents. Requires a vision-capable model; errors clearly otherwise.",
+        "path": "skills/apply-patch/SKILL.md",
+        "blob_sha": "96f7be6c6b824d49ed52aad92cafced8187ab21e",
+        "name": "apply-patch",
+        "description": "Apply a whole Codex / DeepSeek V4A patch (*** Begin Patch ... *** End Patch) with multi-file Add / Update / Move / Delete support. Use for multi-hunk or multi-file edits with whole-patch preflight validation before anything is written; use edit for quick single-occurrence replacements.",
         "frontmatter_issue": null,
         "external_references": false
       }
     ],
     "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
-    "checked_at": "2026-10-23T14:32:35.013281+00:00"
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
+  },
+  {
+    "repo": "primitivesystemsdev/examples",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "prisma/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "product-metrics/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "prostoandriuha/skill-savings-tracker",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4340,7 +6990,7 @@
   },
   {
     "repo": "PV-Bhat/vibe-check-mcp-server",
-    "stars": 502,
+    "stars": 505,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
@@ -4348,6 +6998,14 @@
   },
   {
     "repo": "qinghui316/ecl-harness-engineer",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "qingsongcui/ContextCore",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4363,12 +7021,44 @@
     ]
   },
   {
+    "repo": "quinnod345/ponder",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "r7lab/pqc-radar",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "radres/call-me",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "rafsilva85/credit-optimizer-v5",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
       "collection:sickn33/agentic-awesome-skills"
     ]
+  },
+  {
+    "repo": "RainBowLuoCS/Gamer",
+    "stars": 1707,
+    "origins": [
+      "search:\"long-horizon\" agent in:name,description archived:false"
+    ],
+    "status": "unverified_reference"
   },
   {
     "repo": "rainmanjam/poka-yoke",
@@ -4384,6 +7074,22 @@
     "status": "unverified_reference",
     "origins": [
       "collection:ComposioHQ/awesome-claude-skills"
+    ]
+  },
+  {
+    "repo": "raphaelai-openlab/raphael-agent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "rarora2026-gif/postwharf-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
     ]
   },
   {
@@ -4419,6 +7125,22 @@
     ]
   },
   {
+    "repo": "RevylAI/revyl-cli",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "rhinorescuejason-cpu/ai-video-agent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "riffkit/skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -4428,6 +7150,22 @@
   },
   {
     "repo": "rmyndharis/antigravity-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "robinfaraj/postel-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "robocular/cutline-mcp",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4451,6 +7189,14 @@
     ]
   },
   {
+    "repo": "romainsimon/backlinks-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "romankurnovskii/etemaro",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -4459,8 +7205,16 @@
     ]
   },
   {
+    "repo": "rrrrrremy/partspec-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "RUC-NLPIR/Awesome-Long-Horizon-Agents",
-    "stars": 845,
+    "stars": 889,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
@@ -4473,6 +7227,14 @@
     "origins": [
       "collection:sickn33/agentic-awesome-skills"
     ]
+  },
+  {
+    "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+    "stars": 13187,
+    "origins": [
+      "search:\"research\" skill in:name,description stars:>=100 archived:false"
+    ],
+    "status": "unverified_reference"
   },
   {
     "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
@@ -4557,7 +7319,7 @@
   },
   {
     "repo": "scaleapi/SWE-bench_Pro-os",
-    "stars": 550,
+    "stars": 585,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
@@ -4581,11 +7343,35 @@
   },
   {
     "repo": "ScrapeCreators/social-media-research-skills",
-    "stars": 4579,
+    "stars": 10278,
     "origins": [
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
     "status": "unverified_reference"
+  },
+  {
+    "repo": "scrapingrabbit/scrapingrabbit-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "seankwon816/foragent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "seankwon816/givagent-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "SeanZoR/claude-speed-reader",
@@ -4604,6 +7390,14 @@
     ]
   },
   {
+    "repo": "seg-0115/cn-shorts-studio",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "sendblue-api/sendblue-cli",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -4612,7 +7406,31 @@
     ]
   },
   {
+    "repo": "sequenzy/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "sergebulaev/linkedin-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "SergiuPogor/curlshot-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "sfxmint/sfxmint-mcp",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4644,7 +7462,31 @@
     ]
   },
   {
+    "repo": "shifulegend/claude-ready",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "shisan12323/giky-api-visual-planner",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "shitianfang/jev-use",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "shivanshmehendiratta/groundsocial-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4660,7 +7502,31 @@
     ]
   },
   {
+    "repo": "shomiko/3sessions_vibecoding_workflow",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "shomiko/kick-inpon.skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "Shpigford/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "sightradar-hq/sightradar-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4716,6 +7582,14 @@
     ]
   },
   {
+    "repo": "smresponsibilities/diypets",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "socai-io/jev-social",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -4724,7 +7598,31 @@
     ]
   },
   {
+    "repo": "sonnet35/rankinpublic-agents",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "soundza/soundza-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "sparklingneuronics/sparkling-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "sparkray-ai/sparkray-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4788,7 +7686,47 @@
     ]
   },
   {
+    "repo": "staticbox-co/staticbox",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "stefanautomateed/shipvela-codex",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "stlin256/article-to-art",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "stqnbapxao-source/structmint-b2b-automation-kit",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "stqnbapxao-source/structmint-vibecoder-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "studiorouter/skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4820,6 +7758,14 @@
     ]
   },
   {
+    "repo": "superdesigndev/treg",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "supernovae-st/nika-agents",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -4829,6 +7775,70 @@
   },
   {
     "repo": "Suraj1235/open-dynamic-workflows",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "suzhe-ai/suzhe-ui",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "swswordholy-tech/agentschat",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "sybil-solutions/glm-flash-lite",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "sybil-solutions/inference-optimisation-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "sybil-solutions/local-studio",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "synchronicity-labs/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "t1ll/nodback",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Tains-Max/orca-starter",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4868,6 +7878,14 @@
     ]
   },
   {
+    "repo": "target1m/footval-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "target1m/traderspy-mcp",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -4877,6 +7895,30 @@
   },
   {
     "repo": "tellmefrankie/news-engine",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "tencent-rtc/agent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "tengbot/claude-motion-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "tenlyra-ai/aiboom-agent-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4916,7 +7958,63 @@
     ]
   },
   {
+    "repo": "theguysaccount/syncbook-chatgpt",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "thieuhoangviet/openclaw-x-apikey",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "tidybytetools/agent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "timini/agentic-verification",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "timwukp/agent-skills-best-practice",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "tivrin/tivrin-claude-cursor-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "tobemagic/deepseek-harness-bluebook",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4932,7 +8030,63 @@
     ]
   },
   {
+    "repo": "tomoyaf/tiktok-slideshow-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "tony-sha/pressplot",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "tony-sha/riglint",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "topics/skill-library",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "transcriptfetch/youtube-transcript-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "travelkitdev/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "travisvn/awesome-claude-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "traxy-ai/traxy-plugin",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4949,14 +8103,38 @@
   },
   {
     "repo": "tt-a1i/archify",
-    "stars": 88162,
+    "stars": 114788,
     "origins": [
       "search:topic:agent-skills stars:>=100 archived:false"
     ],
     "status": "unverified_reference"
   },
   {
+    "repo": "tuantqse90/chordsi",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "tuantqse90/moltnode-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "tubeagentkit/youtube-transcript-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "tunglambk/calm-console-design",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4972,7 +8150,23 @@
     ]
   },
   {
+    "repo": "twtdata/x-trends-history-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "uberskillsdev/uberSKILLS",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "uiverify/uiverify",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -4988,7 +8182,39 @@
     ]
   },
   {
+    "repo": "ukorvl/lightweight-charts-react-components",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "UmarSiddiqui/obsess",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "umutbozdag/agent-skills-manager",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Undertone0809/Cublet",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Undertone0809/mova-ui",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -5010,6 +8236,41 @@
     "origins": [
       "collection:sickn33/agentic-awesome-skills"
     ]
+  },
+  {
+    "repo": "usemoss/moss",
+    "stars": 6395,
+    "origins": [
+      "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
+    ],
+    "status": "verified_candidate",
+    "canonical_repo": "usemoss/moss",
+    "commit": "16ac32432cc54ad02807e8976aa9e70407e2038a",
+    "repository_license": "BSD-2-Clause",
+    "skill_paths": [
+      "examples/moss-pikachu/.cursor/skills/moss-pikachu/SKILL.md",
+      "packages/zo-computer/zo-skill/SKILL.md"
+    ],
+    "samples": [
+      {
+        "path": "examples/moss-pikachu/.cursor/skills/moss-pikachu/SKILL.md",
+        "blob_sha": "b4aa404ca4ad99b830fe38427e4deb2daa177ff0",
+        "name": "moss-pikachu",
+        "description": "Build and maintain Moss Pikachu, a macOS menu bar semantic file search app using Moss Python SDK (PyPI moss>=1.6.0), FSEvents, SwiftUI, and Pikachu pet animations. Use when working on MossPikachu, moss_worker.py, FileMonitor, SearchService, menu bar overlay, or Moss integration in this repository.",
+        "frontmatter_issue": null,
+        "external_references": true
+      },
+      {
+        "path": "packages/zo-computer/zo-skill/SKILL.md",
+        "blob_sha": "29853ab394ba362ba7e7887266053acc2d3490a1",
+        "name": "moss-search",
+        "description": "Sub-10ms semantic search for Zo via Moss. Create indexes, add documents, and query them\nwith semantic and keyword search. Use when users want to search through documents,\nknowledge bases, or any text content.\n",
+        "frontmatter_issue": null,
+        "external_references": false
+      }
+    ],
+    "scope": "完整目录树与有限说明抽样；未执行、安装或验证运行兼容性",
+    "checked_at": "2026-12-28T08:06:31.643132+00:00"
   },
   {
     "repo": "user-attachments/assets",
@@ -5053,6 +8314,22 @@
     ]
   },
   {
+    "repo": "vanthienha199/one-app-100-looks",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Veer376/browser-sense",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "vercel-labs/agent-skills",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "indexed",
@@ -5061,8 +8338,16 @@
     ]
   },
   {
+    "repo": "vercel-labs/vgpu",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "verl-project/uni-agent",
-    "stars": 691,
+    "stars": 779,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
@@ -5077,7 +8362,39 @@
     ]
   },
   {
+    "repo": "vic-chen-160/ikea-style-manual",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "vidnavigator/skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "vipin-si/article-illustrations",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Virlo-AI/openshortform",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "vividanalyticsuk/tenderline-ai-integrations",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -5117,6 +8434,14 @@
     "status": "unverified_reference"
   },
   {
+    "repo": "Vomo-ai/vomo-connector",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "vostride/agent-qa",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -5141,6 +8466,14 @@
     ]
   },
   {
+    "repo": "vshulcz/deja-vu",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "vudovn/antigravity-kit",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -5149,8 +8482,16 @@
     ]
   },
   {
+    "repo": "vutantai95/vietqr-emv-python",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
-    "stars": 17963,
+    "stars": 21402,
     "origins": [
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
@@ -5165,7 +8506,55 @@
     ]
   },
   {
+    "repo": "wasp-lang/wasp-agent-plugins",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "wassim-azi/agy-powerline",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "watchingyourback1/ai-video-pricing-index",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "wdc1209/ai-cli-doctor",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "weaviate/agent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "webly-ai/webly-plugin",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "websanya/drawio-diagrams",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -5197,6 +8586,14 @@
     ]
   },
   {
+    "repo": "whereisdw/claude-code-breaking-changes",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "whoisabhishekadhikari/lovable-cleanup",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -5210,6 +8607,22 @@
     "status": "unverified_reference",
     "origins": [
       "collection:ComposioHQ/awesome-claude-skills"
+    ]
+  },
+  {
+    "repo": "wilu222/unpolish-ai-writing",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "wiroai/Wiro-Skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
     ]
   },
   {
@@ -5230,7 +8643,7 @@
   },
   {
     "repo": "WooooDyy/AgentGym-RL",
-    "stars": 880,
+    "stars": 902,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
@@ -5238,6 +8651,22 @@
   },
   {
     "repo": "work0r-ai/agent-kit",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "worktable/worktable-plugin",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "wrong-nebula/sculta",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -5259,6 +8688,30 @@
     "origins": [
       "collection:sickn33/agentic-awesome-skills"
     ]
+  },
+  {
+    "repo": "wsqusaqi537/general-review-kernel",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "wu736139669/goal-instruction-writer",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "WUBING2023/PaperSpine",
+    "stars": 6704,
+    "origins": [
+      "search:\"research\" skill in:name,description stars:>=100 archived:false"
+    ],
+    "status": "unverified_reference"
   },
   {
     "repo": "wwewtech/anti-slop-design",
@@ -5317,6 +8770,14 @@
     ]
   },
   {
+    "repo": "wyattau/memory-handoff-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "xi-kari/crossframe-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -5341,7 +8802,31 @@
     ]
   },
   {
+    "repo": "xlang-ai/OSWorld-V2",
+    "stars": 504,
+    "origins": [
+      "search:\"long-horizon\" agent in:name,description archived:false"
+    ],
+    "status": "unverified_reference"
+  },
+  {
     "repo": "Xquik-dev/x-twitter-scraper",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "xuehua-s/droidxray",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "xuejinwei97/tianji-ziwei-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -5358,11 +8843,59 @@
   },
   {
     "repo": "XYZ-AI-Lab/AxisAgentic",
-    "stars": 972,
+    "stars": 967,
     "origins": [
       "search:\"long-horizon\" agent in:name,description archived:false"
     ],
     "status": "unverified_reference"
+  },
+  {
+    "repo": "yahor-punko/mavericks-os",
+    "stars": 234,
+    "origins": [
+      "search:\"long-running\" agent in:name,description stars:>=10 archived:false"
+    ],
+    "status": "unverified_reference"
+  },
+  {
+    "repo": "yahyaghourab/local-business-demo-toolkit",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "yan0lovesha/hiring-intent-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "Yangl-dev/lut-from-reference",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "yangzichao/mcp-server-overleaf",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "yanniskiefer/harvey-specter",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "yaojingang/yao-meta-skill",
@@ -5373,7 +8906,23 @@
     ]
   },
   {
+    "repo": "yashh1323/atelier-ui",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "yehudalevy-collab/polis-protocol",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "yiios/llm-api-purity-check",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
     "origins": [
@@ -5397,11 +8946,35 @@
     ]
   },
   {
+    "repo": "ysskrishna/ai-agent-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "yumaheymans/carejobs-mcp",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "yusufkaraaslan/Skill_Seekers",
     "discovered_in": "ComposioHQ/awesome-claude-skills",
     "status": "unverified_reference",
     "origins": [
       "collection:ComposioHQ/awesome-claude-skills"
+    ]
+  },
+  {
+    "repo": "yuzhang-zhong/anyapp-to-personalagents",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
     ]
   },
   {
@@ -5469,6 +9042,14 @@
     ]
   },
   {
+    "repo": "zhangshangyu/redock-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
     "repo": "zhaoxuya520/reverse-skill",
     "discovered_in": "sickn33/agentic-awesome-skills",
     "status": "unverified_reference",
@@ -5476,7 +9057,15 @@
       "collection:sickn33/agentic-awesome-skills",
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
-    "stars": 43109
+    "stars": 46951
+  },
+  {
+    "repo": "zhulinsen/alphasift",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "zircote/.claude",
@@ -5488,11 +9077,27 @@
   },
   {
     "repo": "zLanqing/codex-claude-academic-skills",
-    "stars": 5221,
+    "stars": 6958,
     "origins": [
       "search:\"research\" skill in:name,description stars:>=100 archived:false"
     ],
     "status": "unverified_reference"
+  },
+  {
+    "repo": "zorizavod/agent-team-skills",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
+  },
+  {
+    "repo": "zoybzo/gemlatch-delegate-skill",
+    "discovered_in": "sickn33/agentic-awesome-skills",
+    "status": "unverified_reference",
+    "origins": [
+      "collection:sickn33/agentic-awesome-skills"
+    ]
   },
   {
     "repo": "zubair-trabzada/geo-seo-claude",
